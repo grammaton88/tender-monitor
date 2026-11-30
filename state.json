@@ -3497,7 +3497,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1795796548.2488608,
-  "last_request_at": 1796063909.6756535,
+  "last_request_at": 1796063930.6984422,
   "tenders": {
     "694702": {
       "details": {
@@ -9464,6 +9464,23 @@
       "notice": "",
       "notified": "5017a7905a5e387230bf4b120448e45a93b4d4ffb650a2276dd4352d0da60612"
     },
+    "716884": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 13`714.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 30.11.2026",
+        "buyer": "საქართველოს მუნიციპალური განვითარების ფონდი",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 08.12.2026",
+        "id": "716884",
+        "link": "https://tenders.procurement.gov.ge/public/?go=716884",
+        "reg_num": "NAT260025417",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-11-30T18:38:48.203008+00:00",
+      "notice": ""
+    },
     "716901": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 164`544.00 ლარი",
@@ -9537,7 +9554,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-11-30T18:38:36.624990+00:00",
+  "updated_at": "2026-11-30T18:38:55.077723+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9695,13 +9712,13 @@
     },
     "2026-11-30/gemini-3.5-flash-lite": {
       "date": "2026-11-30",
-      "input": 32281,
+      "input": 41882,
       "model": "gemini-3.5-flash-lite",
-      "output": 434,
+      "output": 555,
       "quota_errors": 0,
-      "requests": 2,
-      "reserved_tokens": 33449,
-      "total": 32715,
+      "requests": 3,
+      "reserved_tokens": 43490,
+      "total": 42437,
       "unknown_usage": 0
     }
   },
