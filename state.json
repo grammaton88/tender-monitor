@@ -3485,7 +3485,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1795796548.2488608,
-  "last_request_at": 1795796540.4407935,
+  "last_request_at": 1796063899.2451231,
   "tenders": {
     "694702": {
       "details": {
@@ -9451,9 +9451,26 @@
       "first_seen": "2026-11-27T16:21:07.617784+00:00",
       "notice": "",
       "notified": "5017a7905a5e387230bf4b120448e45a93b4d4ffb650a2276dd4352d0da60612"
+    },
+    "716901": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 164`544.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 30.11.2026",
+        "buyer": "განათლების მართვის საინფორმაციო სისტემა",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 11.12.2026",
+        "id": "716901",
+        "link": "https://tenders.procurement.gov.ge/public/?go=716901",
+        "reg_num": "NAT260025538",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-11-30T18:38:16.272854+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-11-27T16:22:28.248932+00:00",
+  "updated_at": "2026-11-30T18:38:19.245182+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9608,6 +9625,17 @@
       "reserved_tokens": 153946,
       "total": 149804,
       "unknown_usage": 0
+    },
+    "2026-11-30/gemini-3.5-flash-lite": {
+      "date": "2026-11-30",
+      "input": 0,
+      "model": "gemini-3.5-flash-lite",
+      "output": 0,
+      "quota_errors": 0,
+      "requests": 1,
+      "reserved_tokens": 12553,
+      "total": 0,
+      "unknown_usage": 1
     }
   },
   "version": 1
