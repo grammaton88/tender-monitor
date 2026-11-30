@@ -3502,7 +3502,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1795796548.2488608,
+  "last_monitor_run_at": 1796063986.789266,
   "last_request_at": 1796063930.6984422,
   "tenders": {
     "694702": {
@@ -6118,7 +6118,7 @@
       "error": "",
       "first_seen": "2026-11-27T16:19:55.076274+00:00",
       "notice": "",
-      "notified": "99df6bcaf98e96f6d31a96167c269e079fd27972c911637d9b08c036ff69d61f"
+      "notified": "5c515cadbec7fe530a7da3a9f07c902ac61bba824941a22faee2f931bc6198b6"
     },
     "710229": {
       "details": {
@@ -9531,7 +9531,8 @@
       },
       "error": "",
       "first_seen": "2026-11-30T18:38:48.203008+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "a9a12462379afec411775ca7be6279bca7c326283836fbf454f699987db2e94d"
     },
     "716901": {
       "details": {
@@ -9603,10 +9604,11 @@
       },
       "error": "",
       "first_seen": "2026-11-30T18:38:16.272854+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "938454eec87585c8a84125d4af3cd318bf409a00df2611b5a7e287ee52dd2f72"
     }
   },
-  "updated_at": "2026-11-30T18:39:32.109023+00:00",
+  "updated_at": "2026-11-30T18:39:46.789342+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
