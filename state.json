@@ -3073,6 +3073,12 @@
       "subject": "პროგრამული უზრუნველყოფის ლიცენზიები (Exchange Online - 900 ცალი და Microsoft 365 Business Standard + Teams - 300 ცალი)",
       "warranty": "12 კალენდარული თვე"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f": {
+      "confidential": null,
+      "delivery_deadline": "2026 წლის 23 დეკემბრიდან 1 წლის განმავლობაში",
+      "subject": "FortiGate-201F (S/N: FG201FT922905472) 1-წლიანი UTP ლიცენზია (FC-10-F201F-950-02-12), 1 ცალი",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/51c1ac6ff4ff6c1ab9e8bf53bd27d0476bec544b874f47c4695e18041ae301ad": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 15 კალენდარული დღე",
@@ -9476,7 +9482,53 @@
         "reg_num": "NAT260025417",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2188972": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f",
+          "error": "",
+          "hash": "e0db83457f22fe0201921a99ed22da5f8840e43b288e1537d5be0bd9f830da54",
+          "id": "que/2188972",
+          "name": "დანართი N1 - ტექნიკური დავალება - FortiGate-201F ლიცენზია.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2188972&code=1795802700"
+        },
+        "que/2188973": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f",
+          "error": "",
+          "hash": "94eaf16bca0523e827c07ae7f574b2640d04452ab59c9f2e24f10a415869bc9c",
+          "id": "que/2188973",
+          "name": "დანართი N2 - ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2188973&code=1795802705"
+        },
+        "que/2188987": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f",
+          "error": "",
+          "hash": "ea06a6bec34e968f2c62ed7626df2500ece0d3df9bd74a270cfd90956d38fa1d",
+          "id": "que/2188987",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2188987&code=1795802910"
+        },
+        "que/2189752": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f",
+          "error": "",
+          "hash": "c71bbaf11451d6fe694a5ab3b450bebd56dc2e4092b5d445741ffb2f1451eea4",
+          "id": "que/2189752",
+          "name": "ოქმი N1 - ლიცენზია.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2189752&code=1796047046"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/4f5e1d5cae95b38c0911ba1fc1db60c8e714cc256d3464aaa56d9454f5a4870f",
+          "error": "",
+          "hash": "570ef013eeb1c663b58391490e67d9c4e3ba8f1432f7a51033062dd1b4116559",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=716884"
+        }
+      },
       "error": "",
       "first_seen": "2026-11-30T18:38:48.203008+00:00",
       "notice": ""
@@ -9554,7 +9606,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-11-30T18:38:55.077723+00:00",
+  "updated_at": "2026-11-30T18:39:16.333477+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
