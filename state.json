@@ -3515,7 +3515,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796063986.789266,
-  "last_request_at": 1796394682.8085084,
+  "last_request_at": 1796394703.170302,
   "tenders": {
     "694702": {
       "details": {
@@ -9735,9 +9735,26 @@
       "first_seen": "2026-11-30T18:38:16.272854+00:00",
       "notice": "",
       "notified": "938454eec87585c8a84125d4af3cd318bf409a00df2611b5a7e287ee52dd2f72"
+    },
+    "718215": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 865.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 03.12.2026",
+        "buyer": "შინაგან საქმეთა სამინისტროს საქვეუწყებო დაწესებულება სასაზღვრო პოლიცია",
+        "category": "32500000-სატელეკომუნიკაციო მოწყობილობები და აქსესუარები",
+        "deadline": "წინადადებების მიღების ვადა: 11.12.2026",
+        "id": "718215",
+        "link": "https://tenders.procurement.gov.ge/public/?go=718215",
+        "reg_num": "NAT260026074",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-04T14:31:39.730127+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-04T14:31:32.028105+00:00",
+  "updated_at": "2026-12-04T14:32:01.331948+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9906,13 +9923,13 @@
     },
     "2026-12-04/gemini-3.5-flash-lite": {
       "date": "2026-12-04",
-      "input": 18209,
+      "input": 27801,
       "model": "gemini-3.5-flash-lite",
-      "output": 298,
+      "output": 435,
       "quota_errors": 0,
-      "requests": 2,
-      "reserved_tokens": 18745,
-      "total": 18507,
+      "requests": 3,
+      "reserved_tokens": 28589,
+      "total": 28236,
       "unknown_usage": 0
     }
   },
