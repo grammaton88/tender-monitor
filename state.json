@@ -3527,7 +3527,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796063986.789266,
-  "last_request_at": 1796394729.0744216,
+  "last_request_at": 1796394783.0467634,
   "tenders": {
     "694702": {
       "details": {
@@ -7807,6 +7807,23 @@
       "notice": "",
       "notified": "411ae049ec5a378bde407fc0054fc414c4952b4c2b979951ae278ae4be4661ad"
     },
+    "712653": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 13`913.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 03.12.2026",
+        "buyer": "საქართველოს ენერგეტიკისა და წყალმომარაგების მარეგულირებელი ეროვნული კომისია",
+        "category": "48700000-პროგრამული პაკეტების მომსახურე პროგრამები",
+        "deadline": "წინადადებების მიღების ვადა: 11.12.2026",
+        "id": "712653",
+        "link": "https://tenders.procurement.gov.ge/public/?go=712653",
+        "reg_num": "NAT260026038",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-04T14:32:59.975955+00:00",
+      "notice": ""
+    },
     "712674": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 9`000.00 ლარი",
@@ -9864,7 +9881,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-04T14:32:58.290729+00:00",
+  "updated_at": "2026-12-04T14:34:09.021498+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10033,13 +10050,13 @@
     },
     "2026-12-04/gemini-3.5-flash-lite": {
       "date": "2026-12-04",
-      "input": 43849,
+      "input": 57814,
       "model": "gemini-3.5-flash-lite",
-      "output": 529,
+      "output": 642,
       "quota_errors": 0,
-      "requests": 4,
-      "reserved_tokens": 45589,
-      "total": 44378,
+      "requests": 5,
+      "reserved_tokens": 59946,
+      "total": 58456,
       "unknown_usage": 0
     }
   },
