@@ -9625,7 +9625,7 @@
       "notified": "938454eec87585c8a84125d4af3cd318bf409a00df2611b5a7e287ee52dd2f72"
     }
   },
-  "updated_at": "2026-12-04T14:29:54.905331+00:00",
+  "updated_at": "2026-12-04T14:31:15.866085+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9794,14 +9794,14 @@
     },
     "2026-12-04/gemini-3.5-flash-lite": {
       "date": "2026-12-04",
-      "input": 0,
+      "input": 11448,
       "model": "gemini-3.5-flash-lite",
-      "output": 0,
+      "output": 183,
       "quota_errors": 0,
       "requests": 1,
       "reserved_tokens": 11728,
-      "total": 0,
-      "unknown_usage": 1
+      "total": 11631,
+      "unknown_usage": 0
     }
   },
   "version": 1
