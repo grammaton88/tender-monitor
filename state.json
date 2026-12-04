@@ -2881,6 +2881,12 @@
       "subject": "21 ცალი ლეპტოპი და 3 ცალი სამუშაო სადგური",
       "warranty": "მიღება-ჩაბარების აქტის გაფორმებიდან არანაკლებ 2 წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/0624b5e21036b546d8e988b6e52ab17e61018d517ab149cb7790c8179cd2eef8": {
+      "confidential": null,
+      "delivery_deadline": "არაუგვიანეს 2026 წლის 30 დეკემბრისა",
+      "subject": "არსებული Barracuda Web Application Firewall Appliance 860 Energize Updates Subscription-ის 2 (ორი) ცალი ლიცენზიის/მხარდაჭერის განახლება",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/065867809245ec03fc5d7dceaf403252882d03639c609dabeadc73eebfacb10d": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან და მისი ძალაში შესვლიდან - 2026 წლის 31 დეკემბრამდე, ყოველ კონკრეტულ ჯერზე შემსყიდველის მოთხოვნიდან არაუმეტეს 30 კალენდარული დღის განმავლობაში",
@@ -9380,7 +9386,42 @@
         "reg_num": "NAT260026291",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2196892": {
+          "error": "Unsupported file or HTML/session error instead of PDF/DOCX/XLSX",
+          "id": "que/2196892",
+          "name": "ფასთა ცხრილი (დანართი N1)).xls",
+          "status": "skipped",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196892&code=1796408209"
+        },
+        "que/2196894": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/0624b5e21036b546d8e988b6e52ab17e61018d517ab149cb7790c8179cd2eef8",
+          "error": "",
+          "hash": "027be2274f88c27669f263f8898714f472eab1508b80d9c916b3e6eb3fe11498",
+          "id": "que/2196894",
+          "name": "ხელშეკრულების პროექტი - WAF.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196894&code=1796408236"
+        },
+        "que/2196895": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/0624b5e21036b546d8e988b6e52ab17e61018d517ab149cb7790c8179cd2eef8",
+          "error": "",
+          "hash": "af118962579375414321ce5cdc3bef9406155bad82677d3a2ffb209ba6d1acda",
+          "id": "que/2196895",
+          "name": "WAF ლიცენზიები - მხარდაჭერა - სატენდერო კომისიის სხდომის ოქმი N1--.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196895&code=1796408262"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/0624b5e21036b546d8e988b6e52ab17e61018d517ab149cb7790c8179cd2eef8",
+          "error": "",
+          "hash": "01a40233f189c54a388b5d370b6f60249bce4c51e00fa1a8c6afbb867bf1edcc",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=716291"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-04T14:32:03.014537+00:00",
       "notice": ""
@@ -9823,7 +9864,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-04T14:32:21.447534+00:00",
+  "updated_at": "2026-12-04T14:32:38.060641+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
