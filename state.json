@@ -3193,6 +3193,12 @@
       "subject": "PDF დოკუმენტებთან სამუშაო პროგრამული უზრუნველყოფის 10 მომხმარებლის ერთწლიანი ლიცენზია",
       "warranty": "1 წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/79263b2ee52dedc13715931c3e535fb01ef8ca7d730feb8dbf23f0f2ed14b1ce": {
+      "confidential": null,
+      "delivery_deadline": "არაუმეტეს 60 კალენდარული დღე ხელშეკრულების გაფორმებიდან",
+      "subject": "სერვერის ქსელური ადაპტერი - 5 ცალი, ქსელის კაბელი - 10 ცალი",
+      "warranty": "არანაკლებ 12 თვის ვადით მიღება-ჩაბარების აქტის გაფორმებიდან"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/7a157e23b0d8455179b0f737b6909c69a76f958d2e833808aefa08945e9942da": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 7 კალენდარული დღის განმავლობაში",
@@ -3379,6 +3385,12 @@
       "subject": "საგარეო საქმეთა სამინისტროს ქსელისა და უსაფრთხოების ინფრასტრუქტურაში არსებული კომპონენტების (ფაერვოლების) და მათი სამართავი პროგრამული უზრუნველყოფის ლიცენზიების განახლება (CPV48218000)",
       "warranty": "24/7 მწარმოებლის გარანტია/ტექნიკური მხარდაჭერა"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 30 სამუშაო დღის განმავლობაში, მაგრამ არაუგვიანეს 2027 წლის 4 იანვრისა",
+      "subject": "კომპიუტერული ქსელის კომუტატორები (ე.წ სვიჩი): მართვადი PoE კომუტატორი (2 ცალი), მართვადი PoE კომუტატორი (2 ცალი), PoE კომუტატორი (3 ცალი), არამართვადი კომუტატორი (5 ცალი), არამართვადი კომუტატორი (5 ცალი)",
+      "warranty": "მიღება - ჩაბარების აქტის გაფორმებიდან - 1 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/c4a7f15e7fae9af7aa8ab3f13bd6fa6ac855db60ba7f4fb0677d3d868ed10f1d": {
       "confidential": null,
       "delivery_deadline": "არაუგვიანეს 2027 წლის 26 იანვრისა ან ხელშეკრულების ძალაში შესვლიდან 5 კალენდარული დღე",
@@ -3503,7 +3515,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796063986.789266,
-  "last_request_at": 1796394594.9052534,
+  "last_request_at": 1796394682.8085084,
   "tenders": {
     "694702": {
       "details": {
@@ -8568,7 +8580,53 @@
         "reg_num": "NAT260026075",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2178538": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d",
+          "error": "",
+          "hash": "1a864da561eca16c8f55411afcb6311d5590c0b1c45a43a8c6c5197d3f12e75d",
+          "id": "que/2178538",
+          "name": "შესყიდვის ობიექტის დასახელება, ტექნიკური მახასითებლები და რაოდენობა.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2178538&code=1794822114"
+        },
+        "que/2178540": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d",
+          "error": "",
+          "hash": "16b0fd0d6efcfec8f1a882bd509155e96362a84a20208fdf63dc90ab50e72ab2",
+          "id": "que/2178540",
+          "name": "პრეტენდენტის წარმოსადგენი ფასების ცხრილი (დანართი N1).xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2178540&code=1794822160"
+        },
+        "que/2178545": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d",
+          "error": "",
+          "hash": "4310afef275230cf1dfbb572b9643d4992157c4011ffa3be8244e441f7910bbf",
+          "id": "que/2178545",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2178545&code=1794822491"
+        },
+        "que/2195526": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d",
+          "error": "",
+          "hash": "309b46b530815e3ccad616caa39981b44b30d1c475040237ad0439bcd2a672f2",
+          "id": "que/2195526",
+          "name": "სატენდერო კომისიის სხდომის ოქმი-N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2195526&code=1796321426"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c324ff108d715a9d9b9ba2b7aff57127352b17950c8a316eeb9b3bb937647e6d",
+          "error": "",
+          "hash": "5ec53e5a03ceb2aa45502defe142c7b75cc79bd36fc6ec40eaaa09abca5a0f6d",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=713991"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-04T14:29:51.920292+00:00",
       "notice": ""
@@ -9304,6 +9362,60 @@
       "notice": "",
       "notified": "8844d80f75ed64563907cbf6c99379ba371c8fba49fed01f375b1cbad8147f2f"
     },
+    "716305": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 4`770.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 01.12.2026",
+        "buyer": "საქართველოს ცენტრალური საარჩევნო კომისია",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 09.12.2026",
+        "id": "716305",
+        "link": "https://tenders.procurement.gov.ge/public/?go=716305",
+        "reg_num": "NAT260025685",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2186349": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/79263b2ee52dedc13715931c3e535fb01ef8ca7d730feb8dbf23f0f2ed14b1ce",
+          "error": "",
+          "hash": "1f3ecd637fb36c0c173646f599565642d6bae575b082e73dc5e368bc8eb989b2",
+          "id": "que/2186349",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2186349&code=1795633548"
+        },
+        "que/2191772": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/79263b2ee52dedc13715931c3e535fb01ef8ca7d730feb8dbf23f0f2ed14b1ce",
+          "error": "",
+          "hash": "f10556045b6d91c8ea9a694da8d7b2645518b5262cdd65a9fb47d43c31fc9e51",
+          "id": "que/2191772",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2191772&code=1796140566"
+        },
+        "que/2191847": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/79263b2ee52dedc13715931c3e535fb01ef8ca7d730feb8dbf23f0f2ed14b1ce",
+          "error": "",
+          "hash": "b77026604e068bb7c10a8cc690b204123173bd301d62b3123c44e381be48c725",
+          "id": "que/2191847",
+          "name": "ოქმი 02.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2191847&code=1796141748"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/79263b2ee52dedc13715931c3e535fb01ef8ca7d730feb8dbf23f0f2ed14b1ce",
+          "error": "",
+          "hash": "f66f6642122ec3a61d73524f8aa9b2b583a8059d6316133f3d0ad83e29c4fc0b",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=716305"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-04T14:31:17.708414+00:00",
+      "notice": ""
+    },
     "716535": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 45`700.00 ლარი",
@@ -9625,7 +9737,7 @@
       "notified": "938454eec87585c8a84125d4af3cd318bf409a00df2611b5a7e287ee52dd2f72"
     }
   },
-  "updated_at": "2026-12-04T14:31:15.866085+00:00",
+  "updated_at": "2026-12-04T14:31:32.028105+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9794,13 +9906,13 @@
     },
     "2026-12-04/gemini-3.5-flash-lite": {
       "date": "2026-12-04",
-      "input": 11448,
+      "input": 18209,
       "model": "gemini-3.5-flash-lite",
-      "output": 183,
+      "output": 298,
       "quota_errors": 0,
-      "requests": 1,
-      "reserved_tokens": 11728,
-      "total": 11631,
+      "requests": 2,
+      "reserved_tokens": 18745,
+      "total": 18507,
       "unknown_usage": 0
     }
   },
