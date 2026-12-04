@@ -2965,6 +2965,12 @@
       "subject": "ოპტიკურ-ბოჭკოვანი კაბელისა და საკომუნიკაციო ინფრასტრუქტურის შესყიდვა (გარე გამოყენების ჰერმეტული სამონტაჟო ყუთი 70 ცალი, გარე გამოყენების გოფრირებული მილი 500 მეტრი, გარე გამოყენების FTP Cat5e კაბელი 4575 მეტრი, მედია კონვერტორი 300 წყვილი, დენის გამანაწილებელი (PDU) 100 ცალი, ოპტიკური პატჩ-კორდი 100 ცალი, PoE კომუტატორი 100 ცალი)",
       "warranty": "მიღება-ჩაბარების აქტის გაფორმებიდან 3 კალენდარული თვის ვადით"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 20 კალენდარული დღის განმავლობაში, მაგრამ არაუადრეს 2027 წლის 04 იანვრისა",
+      "subject": "ადაპტერი (10 ცალი, 5 ცალი), ოპტიკური პიგთეილი (10 ცალი, 10 ცალი), ოპტიკური თვითმზიდი კაბელი (1000 მეტრი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/2aed1960b436a28b1cfa4180a2d85fae162fa0563ce25296a8a7fe7ff35909c0": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 150 კალენდარული დღე",
@@ -3515,7 +3521,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796063986.789266,
-  "last_request_at": 1796394703.170302,
+  "last_request_at": 1796394729.0744216,
   "tenders": {
     "694702": {
       "details": {
@@ -9362,6 +9368,23 @@
       "notice": "",
       "notified": "8844d80f75ed64563907cbf6c99379ba371c8fba49fed01f375b1cbad8147f2f"
     },
+    "716291": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 39`000.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 04.12.2026",
+        "buyer": "საჯარო სამართლის იურიდიული პირი \"საქართველოს საპენსიო ფონდი\"",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 14.12.2026",
+        "id": "716291",
+        "link": "https://tenders.procurement.gov.ge/public/?go=716291",
+        "reg_num": "NAT260026291",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-04T14:32:03.014537+00:00",
+      "notice": ""
+    },
     "716305": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 4`770.00 ლარი",
@@ -9748,13 +9771,59 @@
         "reg_num": "NAT260026074",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2194460": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261",
+          "error": "",
+          "hash": "a717eb54b8b247743eb17325628fd2c1da75f1542dfc162e09b26c8f127e2387",
+          "id": "que/2194460",
+          "name": "შესყიდვის ობიექტის დასახელება რაოდენობა და ტექნიკური მახასაიათებლები.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2194460&code=1796297921"
+        },
+        "que/2194462": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261",
+          "error": "",
+          "hash": "3f1c5932acdab7d28456643936a83a1e41639daf62a8c40607b66b41882d90a1",
+          "id": "que/2194462",
+          "name": "პრეტენდენტის წარმოსადგენი ფასების ცხრილი (დანართი N1) (38).xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2194462&code=1796297943"
+        },
+        "que/2194533": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261",
+          "error": "",
+          "hash": "a160122f6e1f80b0ae40a3b1095c34668079e0606cc1964296e1180236ca3867",
+          "id": "que/2194533",
+          "name": "ხელშეკრულების პროექტი (1) (2).pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2194533&code=1796298837"
+        },
+        "que/2195523": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261",
+          "error": "",
+          "hash": "b9008ad71ba8e5cda5aa004a7f0e342b53fac47449d5f97d1b3f6ccca83f32a9",
+          "id": "que/2195523",
+          "name": "სატენდერო კომისიის სხდომის ოქმი-N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2195523&code=1796321344"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261",
+          "error": "",
+          "hash": "0f88a3613036bb0647cbec4d49e407abce624b9445cc1af0f3789877b8f1d4ed",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=718215"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-04T14:31:39.730127+00:00",
       "notice": ""
     }
   },
-  "updated_at": "2026-12-04T14:32:01.331948+00:00",
+  "updated_at": "2026-12-04T14:32:21.447534+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -9923,13 +9992,13 @@
     },
     "2026-12-04/gemini-3.5-flash-lite": {
       "date": "2026-12-04",
-      "input": 27801,
+      "input": 43849,
       "model": "gemini-3.5-flash-lite",
-      "output": 435,
+      "output": 529,
       "quota_errors": 0,
-      "requests": 3,
-      "reserved_tokens": 28589,
-      "total": 28236,
+      "requests": 4,
+      "reserved_tokens": 45589,
+      "total": 44378,
       "unknown_usage": 0
     }
   },
