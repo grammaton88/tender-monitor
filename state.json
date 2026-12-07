@@ -3433,6 +3433,12 @@
       "subject": "ბრენდმაუერებისთვის 2 წლიანი საგარანტიო მომსახურება, მხარდაჭერის სერვისი და ლიცენზიები",
       "warranty": "2 (ორი) წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/c5b0b7194e8fb9799cd7aa412c08c771d598e3c154ce86f89ea0fae9cc719f71": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 20 (ოცი) კალენდარული დღე",
+      "subject": "HPE კომპანიის წარმოების MSA 2060 შენახვის სისტემაზე, StoreEasy 1660 სარეზერვო ასლების სისტემაზე, FlexFabric 5945 2-slot კომუტატორის და 5510 24G 4SFP+ HI კომუტატორის ტექნიკის გარანტია და ტექნიკური მხარდაჭერა",
+      "warranty": "3 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/c76fd530234a1d166a5644856a3ad0a5285af3c9d7b2c46dfc3a536e853acb84": {
       "confidential": "საიდუმლო გრიფით გაფორმდება ხელშეკრულება",
       "delivery_deadline": null,
@@ -3468,6 +3474,12 @@
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 100 კალენდარული დღე",
       "subject": "ქსელური ინფრასტრუქტურა: ბრანდმაუერი (NGFW) - 2 ცალი, ტრანსივერები - 22 ცალი, სამონტაჟო კომპლექტი და კვების კაბელები, HA/კლასტერის ტრანსივერები",
       "warranty": "არანაკლებ 3 წელი"
+    },
+    "gemini-3.5-flash-lite/tender-keywords-v4/df28984a8024a516e7446ed022b43ee90313b90cafb53991d678502d2c269379": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 10 კალენდარული დღე",
+      "subject": "Atlassian Guard Standard - 1 ლიცენზია/მხარდაჭერა, Jira Service Management Standard - 1 ლიცენზია/მხარდაჭერა, Jira Standard - 1 ლიცენზია/მხარდაჭერა",
+      "warranty": "არანაკლებ ერთი წელი"
     },
     "gemini-3.5-flash-lite/tender-keywords-v4/dfdedf571f659f90526ab9670ca272c1c21832cfcff1776d18fdcb2a8048712c": {
       "confidential": null,
@@ -3569,7 +3581,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796669176.7832422,
+  "last_request_at": 1796669195.4100137,
   "tenders": {
     "694702": {
       "details": {
@@ -10287,6 +10299,58 @@
       "notice": "",
       "notified": "62f9b9a75adc96b9866d86e5dc5ed6f98bb3d685a5565eb8f6fa9f70c3b99086"
     },
+    "718447": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 30`775.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 04.12.2026",
+        "buyer": "საჯარო სამართლის იურიდიული პირი \"საქართველოს საპენსიო ფონდი\"",
+        "category": "48700000-პროგრამული პაკეტების მომსახურე პროგრამები",
+        "deadline": "წინადადებების მიღების ვადა: 14.12.2026",
+        "id": "718447",
+        "link": "https://tenders.procurement.gov.ge/public/?go=718447",
+        "reg_num": "NAT260026298",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2196947": {
+          "error": "Unsupported file or HTML/session error instead of PDF/DOCX/XLSX",
+          "id": "que/2196947",
+          "name": "ფასების ცხრილი  (დანართი N1) .xls",
+          "status": "skipped",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196947&code=1796410255"
+        },
+        "que/2196948": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/df28984a8024a516e7446ed022b43ee90313b90cafb53991d678502d2c269379",
+          "error": "",
+          "hash": "cd0c43495d8374f17307da93c85271913c3f6f9a7468e196d7ecc218b1c63239",
+          "id": "que/2196948",
+          "name": "ხელშკრულების პროექტი -ჯირა.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196948&code=1796410287"
+        },
+        "que/2196954": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/df28984a8024a516e7446ed022b43ee90313b90cafb53991d678502d2c269379",
+          "error": "",
+          "hash": "f265cb08eb3c843e07d58d5807d259584d54d7cce47b8c7871b62f269aaa2696",
+          "id": "que/2196954",
+          "name": "ოქმი N1 - გადაწყვეტილება ჯირას ლიცენზიები-მხარდაჭერით .pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196954&code=1796410609"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/df28984a8024a516e7446ed022b43ee90313b90cafb53991d678502d2c269379",
+          "error": "",
+          "hash": "3e9ab1a8cb0ee9d16e95cb9c0e77fcc751e0602b46123f00ce6808d5796cb0a0",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=718447"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-07T18:46:30.585989+00:00",
+      "notice": ""
+    },
     "718700": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 281`687.00 ლარი",
@@ -10315,7 +10379,26 @@
         "reg_num": "GEO260000585",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "app/7358439": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c5b0b7194e8fb9799cd7aa412c08c771d598e3c154ce86f89ea0fae9cc719f71",
+          "error": "",
+          "hash": "b01c609c0602aed8bb750d469da956b81deb67b596976584b41e13f9fb3a6521",
+          "id": "app/7358439",
+          "name": "_GEO შესყიდვის დოკუმენტაცია (HPE).pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=app&file=7358439&code=1796659022"
+        },
+        "app/7358441": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/c5b0b7194e8fb9799cd7aa412c08c771d598e3c154ce86f89ea0fae9cc719f71",
+          "error": "",
+          "hash": "9947a7204a7526b69e877e1ec01b32fb0386ad5ca18659b71e7faf369cd162be",
+          "id": "app/7358441",
+          "name": "_ოქმი №1 - GEO - HPE-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=app&file=7358441&code=1796659030"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:46:15.085088+00:00",
       "notice": ""
@@ -10393,7 +10476,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-07T18:46:28.761414+00:00",
+  "updated_at": "2026-12-07T18:46:45.150674+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10573,13 +10656,13 @@
     },
     "2026-12-07/gemini-3.5-flash-lite": {
       "date": "2026-12-07",
-      "input": 77803,
+      "input": 95535,
       "model": "gemini-3.5-flash-lite",
-      "output": 735,
+      "output": 858,
       "quota_errors": 0,
-      "requests": 6,
-      "reserved_tokens": 81743,
-      "total": 78538,
+      "requests": 7,
+      "reserved_tokens": 100559,
+      "total": 96393,
       "unknown_usage": 0
     }
   },
