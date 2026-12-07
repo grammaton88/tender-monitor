@@ -3331,6 +3331,12 @@
       "subject": "სხვადასხვა სახის ქსელური მოწყობილობები (ქსელის კაბელი 1500 მ, კონექტორი 50 ცალი)",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/a1a640da410949f9d30542118b36bc55e354b35473b70064b779017e24b56172": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან, მაგრამ არაუგვიანეს 2026 წლის 31 დეკემბრისა",
+      "subject": "ელექტრონული ფოსტის პროგრამული პაკეტები, საოფისე პროგრამები და მენეჯმენტის სისტემების ლიცენზიები (300 მომხმარებელი)",
+      "warranty": "არაუადრეს 2027 წლის 1 იანვრისა 12 კალენდარული თვის განმავლობაში"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/a2a4ea983723ebc157ff5d5db3c907750e07775365d5e855b15c71e1b0c800ab": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 2028 წლის 31 დეკემბრის ჩათვლით",
@@ -3469,6 +3475,12 @@
       "subject": "ქსელური მოწყობილობები: უსადენო წვდომის წერტილი (4 ცალი), Managed Ethernet Switch (2 ცალი), საკომუნიკაციო კარადა (1 ცალი), პაჩკორდი 0.5 მ (200 ცალი), პაჩკორდი 1 მ (40 ცალი), პაჩპანელი 48 პორტიანი (5 ცალი), ქსელის კაბელი UTP კ-6 (2 რულონი)",
       "warranty": "I და II პოზიციაზე 1 წელი, სხვა პოზიციებზე 1 თვე"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/d905de2346cdfd64a7d0c4ed12f22210f677524208e6462c7d8555cb69ca3bb8": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან, მაგრამ არაუადრეს 2027 წლის 01 იანვრიდან, 2027 წლის 30 ივნისის ჩათვლით",
+      "subject": "დისტანციური იდენტიფიკაციის სერვისი (60000 ცალი) და ვიდეო ზარის სერვისი (600 ცალი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/de232f8a1551c707e2a14af38a551843bdd5beb7f5d6a6d87dd2984b2abdcb4f": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 100 კალენდარული დღე",
@@ -3580,8 +3592,8 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796669209.5278175,
+  "last_monitor_run_at": 1796669244.6902502,
+  "last_request_at": 1796669234.3677065,
   "tenders": {
     "694702": {
       "details": {
@@ -8693,7 +8705,8 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:44:37.758947+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "43e8489d9bde5ed183aa43fff15051af735a679e05c9058bef99137aebe0d9ee"
     },
     "713969": {
       "details": {
@@ -9213,7 +9226,8 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:43:42.050526+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "e88a298b3b8a8f0c8d9c257a9fdf9d14c985a51f8c62fb7e9948394c684e4b3a"
     },
     "715318": {
       "details": {
@@ -9678,7 +9692,8 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:45:24.191130+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "88539a50a08e551d4b4e3e70d45853530574f00dee5c143360c77e0a740f17da"
     },
     "716233": {
       "details": {
@@ -9913,7 +9928,8 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:45:40.600940+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "747ec7d969f15d27bac35ca29be349b9dff5a38b8d853194819e20228af22d81"
     },
     "716535": {
       "details": {
@@ -10349,7 +10365,63 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:46:30.585989+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "9a235916a0bb317634366bade4ff306fd2180dfe8241ff1269a8deb07e3bfadd"
+    },
+    "718643": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 107`970.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 07.12.2026",
+        "buyer": "შემოსავლების სამსახური",
+        "category": "72300000-მონაცემთა მომსახურება",
+        "deadline": "წინადადებების მიღების ვადა: 15.12.2026",
+        "id": "718643",
+        "link": "https://tenders.procurement.gov.ge/public/?go=718643",
+        "reg_num": "NAT260026371",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2196935": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d905de2346cdfd64a7d0c4ed12f22210f677524208e6462c7d8555cb69ca3bb8",
+          "error": "",
+          "hash": "c157918057ba9b70caf3e9c21696079879faf0824cf6643c9461bd144a099cb1",
+          "id": "que/2196935",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196935&code=1796409458"
+        },
+        "que/2196937": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d905de2346cdfd64a7d0c4ed12f22210f677524208e6462c7d8555cb69ca3bb8",
+          "error": "",
+          "hash": "db8d4d177632335fd8fd69680751c4143c9bd6f47e908500904ea41eceb90143",
+          "id": "que/2196937",
+          "name": "ფასების ცხრილი - დანართი N1..xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196937&code=1796409510"
+        },
+        "que/2196941": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d905de2346cdfd64a7d0c4ed12f22210f677524208e6462c7d8555cb69ca3bb8",
+          "error": "",
+          "hash": "ca5033ff88e6e8aa9cf82968dd91f48bd4b726e9a441f7fe62f821d391e73fdf",
+          "id": "que/2196941",
+          "name": "სატენდერო კომისიის სხდომის ოქმი N1-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196941&code=1796409869"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d905de2346cdfd64a7d0c4ed12f22210f677524208e6462c7d8555cb69ca3bb8",
+          "error": "",
+          "hash": "e9161d41e8f8ee0b27a4f705f6fbec7faa12cef91d5e897239ce4aec6e399083",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=718643"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-07T18:47:10.120710+00:00",
+      "notice": "",
+      "notified": "142090bf3fbf609d23f6dfb03a616309d00f7f14d38dc75268d2cab37ce35b01"
     },
     "718700": {
       "details": {
@@ -10365,7 +10437,8 @@
       },
       "documents": {},
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "first_seen": "2026-12-07T18:45:24.004769+00:00"
+      "first_seen": "2026-12-07T18:45:24.004769+00:00",
+      "notified": "9ab8a434d0b4bbbf06ba16d401fb0cbb2fbb3ec80b3adf6056e1f974a5ce3f19"
     },
     "718755": {
       "details": {
@@ -10379,10 +10452,48 @@
         "reg_num": "NAT260026385",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2196728": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a1a640da410949f9d30542118b36bc55e354b35473b70064b779017e24b56172",
+          "error": "",
+          "hash": "6824a4f47988557c838bd217aa2b499245c9ea6c6565ba7f26dc5ed903b91da5",
+          "id": "que/2196728",
+          "name": "დანართი №1 - ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196728&code=1796404265"
+        },
+        "que/2196770": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a1a640da410949f9d30542118b36bc55e354b35473b70064b779017e24b56172",
+          "error": "",
+          "hash": "9713bcd12b8a228a69239e9e15896c2827c0efee632adebe8ec8681aa4716e8c",
+          "id": "que/2196770",
+          "name": "დანართი №2 - ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196770&code=1796405006"
+        },
+        "que/2196971": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a1a640da410949f9d30542118b36bc55e354b35473b70064b779017e24b56172",
+          "error": "",
+          "hash": "226ac7e4d0b222cb34dd08627447aaa89565d6093c3f957156356a4d1f060485",
+          "id": "que/2196971",
+          "name": "ოქმი #1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196971&code=1796411481"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a1a640da410949f9d30542118b36bc55e354b35473b70064b779017e24b56172",
+          "error": "",
+          "hash": "fa605952df3ae3ba0927d2ca60f517a16d00bfe05c7a625c784c3d6a624eeb56",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=718755"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:46:47.089877+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "41fdababa9293bbe4a6cb97eca610f1d30a6177cf3ab73618e3758808d149d13"
     },
     "718949": {
       "details": {
@@ -10418,7 +10529,8 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:46:15.085088+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "043f45e463f72a064b13a25daa9389498b566d5d3776b35eb7fe9cb106728d93"
     },
     "718969": {
       "details": {
@@ -10490,10 +10602,11 @@
       },
       "error": "",
       "first_seen": "2026-12-07T18:45:16.842074+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "99ee24934719ec0a32446e7272ae1b4241c4e4e35c4501c8e643dc752e771018"
     }
   },
-  "updated_at": "2026-12-07T18:47:08.270878+00:00",
+  "updated_at": "2026-12-07T18:47:24.690329+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10673,13 +10786,13 @@
     },
     "2026-12-07/gemini-3.5-flash-lite": {
       "date": "2026-12-07",
-      "input": 112030,
+      "input": 128426,
       "model": "gemini-3.5-flash-lite",
-      "output": 1001,
+      "output": 1124,
       "quota_errors": 0,
-      "requests": 8,
-      "reserved_tokens": 117298,
-      "total": 113031,
+      "requests": 9,
+      "reserved_tokens": 134322,
+      "total": 129550,
       "unknown_usage": 0
     }
   },
