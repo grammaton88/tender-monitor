@@ -3343,6 +3343,12 @@
       "subject": "8 (რვა) ერთეული ქსელის მართვადი კომუტატორი",
       "warranty": "არანაკლებ 12 თვე"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 10 სამუშაო დღის ვადაში",
+      "subject": "Microsoft Windows Server 2025 Datacenter (150 ფიზიკური ბირთვი) და Windows Server 2025 User CAL (450 მომხმარებელი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/a6d5a4375ea3c59a2e037eddc924627fd88415d3fab2a3d86950f341191a5cd2": {
       "confidential": null,
       "delivery_deadline": "სატენდერო კომისიის ოქმით ხელშეკრულების გაფორმების შესაძლებლობის დადასტურებიდან 130 კალენდარული დღე",
@@ -3563,7 +3569,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796669145.8628953,
+  "last_request_at": 1796669176.7832422,
   "tenders": {
     "694702": {
       "details": {
@@ -9846,7 +9852,53 @@
         "reg_num": "NAT260026357",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2196958": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5",
+          "error": "",
+          "hash": "630e6ecd898a1ad876cc487dcac20a0ea326451c1488aa55883ee39b169f5c16",
+          "id": "que/2196958",
+          "name": "ტექნიკური.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196958&code=1796410834"
+        },
+        "que/2196959": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5",
+          "error": "",
+          "hash": "be004fb46b4a054d57a33ebf9bdd7014027449d54522a33d23daf748d6950ee3",
+          "id": "que/2196959",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196959&code=1796410852"
+        },
+        "que/2196961": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5",
+          "error": "",
+          "hash": "b610bc57226c8ded19bf2b11f3a03a72395d9bfccfe1cc6d1c712bbb8be38a36",
+          "id": "que/2196961",
+          "name": "ოქმი N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196961&code=1796410940"
+        },
+        "que/2197368": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5",
+          "error": "",
+          "hash": "53cbbf3a48eaf14983e2a6f4eb675f1546ba8684638f6a58f0f2026733a04629",
+          "id": "que/2197368",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2197368&code=1796640909"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a68db913afb8b7d7a4246a60e83b5c71b02eaf541cf91182657a2a66f86482e5",
+          "error": "",
+          "hash": "0786ee4668e8bb488bca0050d6dbfbdfb56e6b1c5974aa18b4762b99a6729e45",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=716510"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:45:40.600940+00:00",
       "notice": ""
@@ -10251,6 +10303,23 @@
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-07T18:45:24.004769+00:00"
     },
+    "718949": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 95`720.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 07.12.2026",
+        "buyer": "შპს \"საქართველოს ფოსტა\"",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 15.12.2026",
+        "id": "718949",
+        "link": "https://tenders.procurement.gov.ge/public/?go=718949",
+        "reg_num": "GEO260000585",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-07T18:46:15.085088+00:00",
+      "notice": ""
+    },
     "718969": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 102`678.00 ლარი",
@@ -10324,7 +10393,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-07T18:46:02.992512+00:00",
+  "updated_at": "2026-12-07T18:46:28.761414+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10504,13 +10573,13 @@
     },
     "2026-12-07/gemini-3.5-flash-lite": {
       "date": "2026-12-07",
-      "input": 70275,
+      "input": 77803,
       "model": "gemini-3.5-flash-lite",
-      "output": 574,
+      "output": 735,
       "quota_errors": 0,
-      "requests": 5,
-      "reserved_tokens": 73691,
-      "total": 70849,
+      "requests": 6,
+      "reserved_tokens": 81743,
+      "total": 78538,
       "unknown_usage": 0
     }
   },
