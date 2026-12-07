@@ -3581,7 +3581,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796669195.4100137,
+  "last_request_at": 1796669209.5278175,
   "tenders": {
     "694702": {
       "details": {
@@ -10367,6 +10367,23 @@
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-07T18:45:24.004769+00:00"
     },
+    "718755": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 130`114.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 07.12.2026",
+        "buyer": "სს \"საქართველოს ნავთობისა და გაზის კორპორაცია\"",
+        "category": "48900000-სხვადასხვა სახის პროგრამული პაკეტები და კომპიუტერული სისტემები",
+        "deadline": "წინადადებების მიღების ვადა: 18.12.2026",
+        "id": "718755",
+        "link": "https://tenders.procurement.gov.ge/public/?go=718755",
+        "reg_num": "NAT260026385",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-07T18:46:47.089877+00:00",
+      "notice": ""
+    },
     "718949": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 95`720.00 ლარი",
@@ -10476,7 +10493,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-07T18:46:45.150674+00:00",
+  "updated_at": "2026-12-07T18:47:08.270878+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10656,13 +10673,13 @@
     },
     "2026-12-07/gemini-3.5-flash-lite": {
       "date": "2026-12-07",
-      "input": 95535,
+      "input": 112030,
       "model": "gemini-3.5-flash-lite",
-      "output": 858,
+      "output": 1001,
       "quota_errors": 0,
-      "requests": 7,
-      "reserved_tokens": 100559,
-      "total": 96393,
+      "requests": 8,
+      "reserved_tokens": 117298,
+      "total": 113031,
       "unknown_usage": 0
     }
   },
