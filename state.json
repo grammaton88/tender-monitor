@@ -3319,6 +3319,12 @@
       "subject": "25 მომხმარებლისთვის არსებული FileCloud ლიცენზიის განახლებისა და მწარმოებლის ტექნიკური მხარდაჭერის შესყიდვა",
       "warranty": "გააქტიურებიდან 1 (ერთი) წლის ვადით"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/9cbfd9d7eb4d657c8401c7be7e024be3df2430cde87857912f94a149e055a995": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 15 სამუშაო დღის ვადაში",
+      "subject": "სხვადასხვა სახის ქსელური მოწყობილობები (ქსელის კაბელი 1500 მ, კონექტორი 50 ცალი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/a2a4ea983723ebc157ff5d5db3c907750e07775365d5e855b15c71e1b0c800ab": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 2028 წლის 31 დეკემბრის ჩათვლით",
@@ -8610,7 +8616,51 @@
         "reg_num": "NAT260026369",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2196886": {
+          "error": "Unsupported file or HTML/session error instead of PDF/DOCX/XLSX",
+          "id": "que/2196886",
+          "name": "ფასთა ცხრილი (დანართი N1).xls",
+          "status": "skipped",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196886&code=1796408047"
+        },
+        "que/2196887": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/9cbfd9d7eb4d657c8401c7be7e024be3df2430cde87857912f94a149e055a995",
+          "error": "",
+          "hash": "ccff97f0914782f028f3baf08586e0f20731ffcc571500aa0599a6c48249d0a9",
+          "id": "que/2196887",
+          "name": "ხელშეკრულების პროექტი - კაბელები.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196887&code=1796408063"
+        },
+        "que/2196888": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/9cbfd9d7eb4d657c8401c7be7e024be3df2430cde87857912f94a149e055a995",
+          "error": "",
+          "hash": "1b00d63d9e9092276c0275780769f92a16c3ea77a6b4f364757c1b46ccf6495f",
+          "id": "que/2196888",
+          "name": "სხვადასხვა სახის ქსელური მოწყობილობების შესყიდვა -  სატენდერო კომისიის სხდომის ოქმი N1-.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196888&code=1796408080"
+        },
+        "que/2198160": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/9cbfd9d7eb4d657c8401c7be7e024be3df2430cde87857912f94a149e055a995",
+          "error": "",
+          "hash": "1b00d63d9e9092276c0275780769f92a16c3ea77a6b4f364757c1b46ccf6495f",
+          "id": "que/2198160",
+          "name": "სხვადასხვა სახის ქსელური მოწყობილობების შესყიდვა -  სატენდერო კომისიის სხდომის ოქმი N1-.pdf - 07.12.2026 16:06",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2198160&code=1796659606"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/9cbfd9d7eb4d657c8401c7be7e024be3df2430cde87857912f94a149e055a995",
+          "error": "",
+          "hash": "751b4e27505d5049aebf3e3b16abac817e4be3af1db0a188bc532dd683d6a9c2",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=713850"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:44:37.758947+00:00",
       "notice": ""
@@ -10094,7 +10144,7 @@
       "notified": "62f9b9a75adc96b9866d86e5dc5ed6f98bb3d685a5565eb8f6fa9f70c3b99086"
     }
   },
-  "updated_at": "2026-12-07T18:44:55.330302+00:00",
+  "updated_at": "2026-12-07T18:45:12.620834+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
