@@ -3539,7 +3539,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796394855.7393048,
+  "last_request_at": 1796669024.9984143,
   "tenders": {
     "694702": {
       "details": {
@@ -9049,6 +9049,23 @@
       "notice": "",
       "notified": "4727847e7d1929b2ee02e74bae784118270254719948c423e9ecc796f7d8c23d"
     },
+    "714944": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 124`574.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 07.12.2026",
+        "buyer": "სახელმწიფო აუდიტის სამსახური",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 15.12.2026",
+        "id": "714944",
+        "link": "https://tenders.procurement.gov.ge/public/?go=714944",
+        "reg_num": "NAT260026440",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-07T18:43:42.050526+00:00",
+      "notice": ""
+    },
     "715318": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 26`601.00 ლარი",
@@ -10008,7 +10025,7 @@
       "notified": "62f9b9a75adc96b9866d86e5dc5ed6f98bb3d685a5565eb8f6fa9f70c3b99086"
     }
   },
-  "updated_at": "2026-12-04T14:34:25.141147+00:00",
+  "updated_at": "2026-12-07T18:43:44.998491+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10185,6 +10202,17 @@
       "reserved_tokens": 72719,
       "total": 70900,
       "unknown_usage": 0
+    },
+    "2026-12-07/gemini-3.5-flash-lite": {
+      "date": "2026-12-07",
+      "input": 0,
+      "model": "gemini-3.5-flash-lite",
+      "output": 0,
+      "quota_errors": 0,
+      "requests": 1,
+      "reserved_tokens": 11719,
+      "total": 0,
+      "unknown_usage": 1
     }
   },
   "version": 1
