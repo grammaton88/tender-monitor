@@ -3481,6 +3481,12 @@
       "subject": "3 x Wildcard SSL Certificate, 1 x SSL Certificate",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების დადებიდან ან 2027 წლის 01 იანვრიდან - 2027 წლის 31 დეკემბრის ჩათვლით",
+      "subject": "მეილსერვისისა და საოფისე პროგრამული უზრუნველყოფის ლიცენზიები (40 და 130 და 10 ცალი), ანტივირუსი (150 ცალი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/eb07e8f2d6da9c85f78e0c93bbb3156192530376a2ea7990884fee368ef031a4": {
       "confidential": null,
       "delivery_deadline": "2027 წლის 1 იანვრიდან 2027 წლის 31 დეკემბრის ჩათვლით",
@@ -3557,7 +3563,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796394865.141077,
-  "last_request_at": 1796669132.2600627,
+  "last_request_at": 1796669145.8628953,
   "tenders": {
     "694702": {
       "details": {
@@ -9605,7 +9611,53 @@
         "reg_num": "NAT260026396",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2187012": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be",
+          "error": "",
+          "hash": "e4dc1ee16201a2abd248c67fafc2603ee06ba012cf0dc8d66b6455b3498a3751",
+          "id": "que/2187012",
+          "name": "დანართი N2 - ტექნიკური დავალება.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2187012&code=1795701714"
+        },
+        "que/2187122": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be",
+          "error": "",
+          "hash": "161484bc4867d63c8dee3b05cb92ededb679217644bd0a519035d5b3b33e96ed",
+          "id": "que/2187122",
+          "name": "დანართი N1 - ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2187122&code=1795705461"
+        },
+        "que/2196569": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be",
+          "error": "",
+          "hash": "13274b904aa80e5b2d6094a0c926dea1991e22b5973d35c3ad081f4f8013b648",
+          "id": "que/2196569",
+          "name": "ხელშეკრულების პროექტი - ლიცენზიები.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196569&code=1796400990"
+        },
+        "que/2197859": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be",
+          "error": "",
+          "hash": "d6aae1a569b0a0b04a9b35b4b197b12118d20242a244550cdd8c4e9f954fd77d",
+          "id": "que/2197859",
+          "name": "ოქმი N1 - (ლიცენზიები).pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2197859&code=1796653569"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/eac1adc36c8a4e285bdc72b817f8bd7516d56c70d5974c2be86596b1181f40be",
+          "error": "",
+          "hash": "4d78c061cf0162ef148560f921dda0d00b84810fa47e61f4efc8c874432e5992",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=716201"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:45:24.191130+00:00",
       "notice": ""
@@ -9781,6 +9833,23 @@
       "first_seen": "2026-12-04T14:31:17.708414+00:00",
       "notice": "",
       "notified": "d267f43b37e392d1381e11c0562d4f69298df3896db9012a40eb76ff8610f087"
+    },
+    "716510": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 184`077.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 07.12.2026",
+        "buyer": "სახელმწიფო აუდიტის სამსახური",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 18.12.2026",
+        "id": "716510",
+        "link": "https://tenders.procurement.gov.ge/public/?go=716510",
+        "reg_num": "NAT260026357",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-07T18:45:40.600940+00:00",
+      "notice": ""
     },
     "716535": {
       "details": {
@@ -10255,7 +10324,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-07T18:45:32.260122+00:00",
+  "updated_at": "2026-12-07T18:46:02.992512+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10435,14 +10504,14 @@
     },
     "2026-12-07/gemini-3.5-flash-lite": {
       "date": "2026-12-07",
-      "input": 48258,
+      "input": 70275,
       "model": "gemini-3.5-flash-lite",
-      "output": 349,
+      "output": 574,
       "quota_errors": 0,
-      "requests": 4,
-      "reserved_tokens": 64502,
-      "total": 48607,
-      "unknown_usage": 1
+      "requests": 5,
+      "reserved_tokens": 73691,
+      "total": 70849,
+      "unknown_usage": 0
     }
   },
   "version": 1
