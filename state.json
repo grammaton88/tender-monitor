@@ -3593,7 +3593,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796669244.6902502,
-  "last_request_at": 1796669234.3677065,
+  "last_request_at": 1796970033.9498076,
   "tenders": {
     "694702": {
       "details": {
@@ -9503,6 +9503,23 @@
       "notice": "",
       "notified": "18c67852932f68355694ab3ee0abc8825c5ba08ce4f769e19a2c1d0018688a47"
     },
+    "715984": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 5`491.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 10.12.2026",
+        "buyer": "შინაგან საქმეთა სამინისტროს საქვეუწყებო დაწესებულება სასაზღვრო პოლიცია",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 18.12.2026",
+        "id": "715984",
+        "link": "https://tenders.procurement.gov.ge/public/?go=715984",
+        "reg_num": "NAT260026981",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-11T06:20:31.408930+00:00",
+      "notice": ""
+    },
     "716129": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 146`468.00 ლარი",
@@ -10606,7 +10623,7 @@
       "notified": "99ee24934719ec0a32446e7272ae1b4241c4e4e35c4501c8e643dc752e771018"
     }
   },
-  "updated_at": "2026-12-07T18:47:24.690329+00:00",
+  "updated_at": "2026-12-11T06:20:33.949877+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10794,6 +10811,17 @@
       "reserved_tokens": 134322,
       "total": 129550,
       "unknown_usage": 0
+    },
+    "2026-12-10/gemini-3.5-flash-lite": {
+      "date": "2026-12-10",
+      "input": 0,
+      "model": "gemini-3.5-flash-lite",
+      "output": 0,
+      "quota_errors": 0,
+      "requests": 1,
+      "reserved_tokens": 11185,
+      "total": 0,
+      "unknown_usage": 1
     }
   },
   "version": 1
