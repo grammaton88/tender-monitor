@@ -2977,6 +2977,12 @@
       "subject": "ოპტიკურ-ბოჭკოვანი კაბელისა და საკომუნიკაციო ინფრასტრუქტურის შესყიდვა (გარე გამოყენების ჰერმეტული სამონტაჟო ყუთი 70 ცალი, გარე გამოყენების გოფრირებული მილი 500 მეტრი, გარე გამოყენების FTP Cat5e კაბელი 4575 მეტრი, მედია კონვერტორი 300 წყვილი, დენის გამანაწილებელი (PDU) 100 ცალი, ოპტიკური პატჩ-კორდი 100 ცალი, PoE კომუტატორი 100 ცალი)",
       "warranty": "მიღება-ჩაბარების აქტის გაფორმებიდან 3 კალენდარული თვის ვადით"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/25ec396f1f5af1b899e0237c3ce05b59e0597a41d35c4929120fa04e32b8bfb5": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 10 კალენდარული დღე",
+      "subject": "ქსელური აქსესუარების სახელმწიფო შესყიდვა",
+      "warranty": "არანაკლებ 1 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/2a381062ea6b84aa1a9697e01c014f31242babfa3d8c5ef0dec6e0856c233261": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 20 კალენდარული დღის განმავლობაში, მაგრამ არაუადრეს 2027 წლის 04 იანვრისა",
@@ -3599,7 +3605,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796669244.6902502,
-  "last_request_at": 1796970046.1954658,
+  "last_request_at": 1796970064.8995056,
   "tenders": {
     "694702": {
       "details": {
@@ -10686,13 +10692,67 @@
         "reg_num": "NAT260026593",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2198664": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/25ec396f1f5af1b899e0237c3ce05b59e0597a41d35c4929120fa04e32b8bfb5",
+          "error": "",
+          "hash": "21da5c893d37bfd39433a62d000c8109031a83166245d8b584853297830e59a1",
+          "id": "que/2198664",
+          "name": "ფასების ცხრილი (დანართი N1) 1.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2198664&code=1796723440"
+        },
+        "que/2198737": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/25ec396f1f5af1b899e0237c3ce05b59e0597a41d35c4929120fa04e32b8bfb5",
+          "error": "",
+          "hash": "1485824d82f1fa86e74fc7481056f108f966b1a50d2832373a3a3d9228f42373",
+          "id": "que/2198737",
+          "name": "ხელშეკრულების პროექტი..pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2198737&code=1796727169"
+        },
+        "que/2199039": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/25ec396f1f5af1b899e0237c3ce05b59e0597a41d35c4929120fa04e32b8bfb5",
+          "error": "",
+          "hash": "4d2e90eb7ba2d1f114121d3ae609c1d2cb1c4e0401c1a5890e87fee76016191d",
+          "id": "que/2199039",
+          "name": "ოქმი N1 Signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2199039&code=1796736607"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/25ec396f1f5af1b899e0237c3ce05b59e0597a41d35c4929120fa04e32b8bfb5",
+          "error": "",
+          "hash": "31143ce3ce8cbb3551ecf600abe9b665da714ccc106beb49a66eeb233672720c",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=719212"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-11T06:20:37.508184+00:00",
       "notice": ""
+    },
+    "719919": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 5`999`536.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 10.12.2026",
+        "buyer": "განათლების მართვის საინფორმაციო სისტემა",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 11.01.2027",
+        "id": "719919",
+        "link": "https://tenders.procurement.gov.ge/public/?go=719919",
+        "reg_num": "NAT260027014",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-11T06:21:01.445529+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-11T06:20:50.377178+00:00",
+  "updated_at": "2026-12-11T06:21:07.467036+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10883,13 +10943,13 @@
     },
     "2026-12-10/gemini-3.5-flash-lite": {
       "date": "2026-12-10",
-      "input": 25749,
+      "input": 35859,
       "model": "gemini-3.5-flash-lite",
-      "output": 280,
+      "output": 593,
       "quota_errors": 0,
-      "requests": 2,
-      "reserved_tokens": 26421,
-      "total": 26029,
+      "requests": 3,
+      "reserved_tokens": 36775,
+      "total": 36452,
       "unknown_usage": 0
     }
   },
