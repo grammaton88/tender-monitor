@@ -3211,6 +3211,12 @@
       "subject": "MPLS ქსელისათვის მარაგ-ნაწილები: MPLS მარშრუტიზატორი (2 ცალი), ქსელური უსაფრთხოების მარშრუტიზატორი (2 ცალი), ქსელური კომუტატორი (2 ცალი), DWDM Mux/Demux (10 ცალი), DWDM SFP+ ოპტიკური მოდული (10 ცალი), ოპტიკური მოდული (SFP+) (10 ცალი)",
       "warranty": "3 წლიანი მწარმოებლის გარანტია მიღება-ჩაბარების აქტის გაფორმების დღიდან"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან ეტაპობრივად, 2029 წლის 31 დეკემბრის ჩათვლით",
+      "subject": "საგანმანათლებლო ინფრასტრუქტურისთვის Microsoft-ის ლიცენზიების შესყიდვა (2027, 2028 და 2029 წელი): Microsoft 365 A5 - 500 ცალი, Microsoft 365 Copilot EDU Add-on - 500 ცალი, Microsoft 365 A3 + 40 სტუდენტის ბენეფიტი 1 მომხმარებელზე - 10000 ცალი, MS SQL Server Standard (2Lic CoreLic) - 4 ცალი, MS System Center DataCenter (2Lic CoreLic) - 8 ცალი, MS Windows Server Datacenter (2Lic CoreLic) - 32 ცალი, MS Windows Server Standard (2Lic CoreLic) - 32 ცალი, MS Windows Remote Desktop Services (DvcCal) - 30 ცალი, Microsoft Azure (1200$) - 7 ცალი, M365 10TB Extra Storage CAO Edu Sub - 1 ცალი (თითოეულ წელს)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/73e6f92ce770dbc0d8e073404fbddc25fc4759e3ee5f64f49ea96fdfe08368a6": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 5 სამუშაო დღე",
@@ -3605,7 +3611,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796669244.6902502,
-  "last_request_at": 1796970064.8995056,
+  "last_request_at": 1796970081.3677745,
   "tenders": {
     "694702": {
       "details": {
@@ -10511,8 +10517,9 @@
         "status": "გამოცხადებულია"
       },
       "documents": {},
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "",
       "first_seen": "2026-12-07T18:45:24.004769+00:00",
+      "notice": "",
       "notified": "9ab8a434d0b4bbbf06ba16d401fb0cbb2fbb3ec80b3adf6056e1f974a5ce3f19"
     },
     "718755": {
@@ -10680,6 +10687,22 @@
       "notice": "",
       "notified": "99ee24934719ec0a32446e7272ae1b4241c4e4e35c4501c8e643dc752e771018"
     },
+    "719078": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 107`773.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 08.12.2026",
+        "buyer": "საჯარო სამართლის იურიდიული პირი \"საქართველოს საპენსიო ფონდი\"",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 18.12.2026",
+        "id": "719078",
+        "link": "https://tenders.procurement.gov.ge/public/?go=719078",
+        "reg_num": "NAT260026625",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "first_seen": "2026-12-11T06:21:08.963313+00:00"
+    },
     "719212": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 8`376.00 ლარი",
@@ -10746,13 +10769,59 @@
         "reg_num": "NAT260027014",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2201361": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5",
+          "error": "",
+          "hash": "a3439f122f21afa45f2d0c4b781ed8f4433f3542dc904b1ddb770bb2eb457afc",
+          "id": "que/2201361",
+          "name": "ფასების ცხრილი - დანართი N1.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201361&code=1796908174"
+        },
+        "que/2201368": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5",
+          "error": "",
+          "hash": "042f52519649879b7f744f3d93c335aece5d35bc998e8144d5c22278dcf9247e",
+          "id": "que/2201368",
+          "name": "ინფორმაცია გამოცდილების შესახებ - დანართი N2.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201368&code=1796908367"
+        },
+        "que/2201383": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5",
+          "error": "",
+          "hash": "1f8d892d0a448c3ef1ec56fe1732dec3c0aba667477ea4c4a901bec2e64b4ea8",
+          "id": "que/2201383",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201383&code=1796909342"
+        },
+        "que/2201989": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5",
+          "error": "",
+          "hash": "48d55d55c07170e982bcb9fc3a4784fe4c3edadbdf76f78c6193b9f573eee065",
+          "id": "que/2201989",
+          "name": "ოქმი N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201989&code=1796926362"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/71fa68a61975648f8c45c72b195b1a5b1bcdd2d95d439636d500532ed74af9a5",
+          "error": "",
+          "hash": "bdf57d8b52153f93f257b20a7c27d63d08f099b518bdf5a0bc1de2bb2b18de0d",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=719919"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
       "notice": ""
     }
   },
-  "updated_at": "2026-12-11T06:21:07.467036+00:00",
+  "updated_at": "2026-12-11T06:21:23.158110+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10943,13 +11012,13 @@
     },
     "2026-12-10/gemini-3.5-flash-lite": {
       "date": "2026-12-10",
-      "input": 35859,
+      "input": 43870,
       "model": "gemini-3.5-flash-lite",
-      "output": 593,
+      "output": 732,
       "quota_errors": 0,
-      "requests": 3,
-      "reserved_tokens": 36775,
-      "total": 36452,
+      "requests": 4,
+      "reserved_tokens": 44978,
+      "total": 44602,
       "unknown_usage": 0
     }
   },
