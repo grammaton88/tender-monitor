@@ -3517,6 +3517,12 @@
       "subject": "ფერადი კოპიერები (თანმდევი მომსახურებით - მონტაჟი), რაოდენობა: 5 ცალი",
       "warranty": "მიღება-ჩაბარების აქტის გაფორმებიდან 2 წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 30 კალენდარული დღე",
+      "subject": "Architecture Engineering & Construction Collection - 1 ცალი, AutoCAD - 28 ცალი",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/e63a36fd0040a976cd34978111210784ad40f10e525e0bb5caaf6e96f83fec25": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 120 კალენდარული დღის განმავლობაში",
@@ -3616,7 +3622,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1796669244.6902502,
+  "last_monitor_run_at": 1796970114.7444425,
   "last_request_at": 1796970100.0918913,
   "tenders": {
     "694702": {
@@ -9137,10 +9143,57 @@
         "reg_num": "NAT260026792",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2179652": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "error": "",
+          "hash": "3bd7781263385bc9879e280bc3e28c4e03a89a448aa196bb537bcdcaffb5467e",
+          "id": "que/2179652",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179652&code=1794910560"
+        },
+        "que/2179714": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "error": "",
+          "hash": "dca52da185819d557be0d64092cb671300c976551b0c2a53d7d2b9c116e903ec",
+          "id": "que/2179714",
+          "name": "ტექნიკური დავალება.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179714&code=1794913898"
+        },
+        "que/2179725": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "error": "",
+          "hash": "7216a17af5a05e205b4099e94fe8bdae7d9e37f92119ce319a9ef7ed71b4d2f0",
+          "id": "que/2179725",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179725&code=1794914179"
+        },
+        "que/2200730": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "error": "",
+          "hash": "2b9f178cfd28121f680d3d6dce4962e1b60d467b9ad54d669517930e329fd28d",
+          "id": "que/2200730",
+          "name": "ოქმი 1 AutoCAD-ის ლიცენზიები.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2200730&code=1796833754"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "error": "",
+          "hash": "421add9206c9829d62b9da21bf7397c185c8406961eef012150b3bea7cd09679",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=714763"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-11T06:21:36.867332+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "dc3fb94543e4f79195dddbab1a5bcb8d7d906ca46eacb09c8ef1dbcdd8f4b692"
     },
     "714838": {
       "details": {
@@ -9605,7 +9658,8 @@
       },
       "error": "",
       "first_seen": "2026-12-11T06:20:31.408930+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "ebdb3fcde24e4fd20ae6c43b49754258d76aa0db5c94573f149f5e61a8a09068"
     },
     "716129": {
       "details": {
@@ -10580,7 +10634,7 @@
       "error": "",
       "first_seen": "2026-12-07T18:45:24.004769+00:00",
       "notice": "",
-      "notified": "9ab8a434d0b4bbbf06ba16d401fb0cbb2fbb3ec80b3adf6056e1f974a5ce3f19"
+      "notified": "536a5e2c3c9850c1e0d51f2996a9abd9d9ad5ac2b4ae205ef08142771d68fe17"
     },
     "718755": {
       "details": {
@@ -10761,7 +10815,8 @@
       },
       "documents": {},
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "first_seen": "2026-12-11T06:21:08.963313+00:00"
+      "first_seen": "2026-12-11T06:21:08.963313+00:00",
+      "notified": "8eb5a750be1cac43982b81f4f582b560330d552dbd4bf4473bdf52daad213e7a"
     },
     "719212": {
       "details": {
@@ -10815,7 +10870,8 @@
       },
       "error": "",
       "first_seen": "2026-12-11T06:20:37.508184+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "7937587db3f1b2173b480410e2182ab92712a2f14c2358e1345c521f483b182a"
     },
     "719919": {
       "details": {
@@ -10878,10 +10934,11 @@
       },
       "error": "",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "fa814da10e29356cca70977a60a49d3c572439b7c27da6adeec1aea694924ffe"
     }
   },
-  "updated_at": "2026-12-11T06:21:40.091942+00:00",
+  "updated_at": "2026-12-11T06:21:54.744514+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11072,14 +11129,14 @@
     },
     "2026-12-10/gemini-3.5-flash-lite": {
       "date": "2026-12-10",
-      "input": 43870,
+      "input": 55202,
       "model": "gemini-3.5-flash-lite",
-      "output": 732,
+      "output": 809,
       "quota_errors": 0,
       "requests": 5,
       "reserved_tokens": 56618,
-      "total": 44602,
-      "unknown_usage": 1
+      "total": 56011,
+      "unknown_usage": 0
     }
   },
   "version": 1
