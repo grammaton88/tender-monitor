@@ -3565,6 +3565,12 @@
       "subject": "ელექტრონული ფოსტის უსაფრთხოების სისტემა (FortiMail FEVM020000211678 ლიცენზიის განახლება ან ალტერნატიული პროდუქტი)",
       "warranty": "მწარმოებლის 3 წლიანი საგარანტიო მომსახურება, ტექნიკური მხარდაჭერა, პროგრამული უზრუნველყოფის, სიგნატურების და რეპუტაციული ბაზების განახლების სერვისი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 20 კალენდარული დღის განმავლობაში,მაგრამ არაუადრეს 2027 წლის 4 იანვრისა",
+      "subject": "კომპიუტერული ქსელის კაბელის კონექტორი (500, 300 ცალი), შიდა და გარე გამოყენების ქსელის კაბელები (2135, 915, 610 მეტრი), ოპტიკური მედია კონვერტორი (5 წყვილი), ODF ყუთი (4 ცალი), RJ-45 კაპლერი (20 ცალი), საკომუნიკაციო კარადის PDU (8 ცალი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/ff082f887fe41e4aafa46307a7c27368b15dea9021b46639cb9f4771f88c16b3": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 14 დღე",
@@ -3593,7 +3599,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796669244.6902502,
-  "last_request_at": 1796970033.9498076,
+  "last_request_at": 1796970046.1954658,
   "tenders": {
     "694702": {
       "details": {
@@ -9515,7 +9521,53 @@
         "reg_num": "NAT260026981",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2184750": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3",
+          "error": "",
+          "hash": "8497018a35899883b77e61015e2570d6ee160c8725e24198980589bc28ce45ac",
+          "id": "que/2184750",
+          "name": "შესყიდვის ობიექტის დასახელება  რაოდენობა და ტექნიკური მახასაიათებლები (4).xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2184750&code=1795538152"
+        },
+        "que/2184762": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3",
+          "error": "",
+          "hash": "5e011d78a94f9e42cefba39fef9ff3c1d142626707ddf00efda9480d80a4b077",
+          "id": "que/2184762",
+          "name": "ხელშეკრულების პროექტი (13).pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2184762&code=1795538505"
+        },
+        "que/2201331": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3",
+          "error": "",
+          "hash": "6d4d459a19f316d7dc2fc809b41e5625397e4d0a0f214cdcb004e30e41e7d518",
+          "id": "que/2201331",
+          "name": "პრეტენდენტის წარმოსადგენი ფასების ცხრილი (დანართი N1).xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201331&code=1796907063"
+        },
+        "que/2201907": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3",
+          "error": "",
+          "hash": "0be85d9520cc4063040ef0c004df297e75ce7591e4b78b2fcd9f6807bfc4c0b6",
+          "id": "que/2201907",
+          "name": "სატენდერო კომისიის სხდომის ოქმი-N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2201907&code=1796924022"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/feaf8c6d36e92ec242c16b99489f016c31c7fe3ccc2c9cca864e1db1da3713c3",
+          "error": "",
+          "hash": "95649fadbd4c1590220528dad14342d414f5a09893c7a9bc4501222eff82b4d8",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=715984"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-11T06:20:31.408930+00:00",
       "notice": ""
@@ -10621,9 +10673,26 @@
       "first_seen": "2026-12-07T18:45:16.842074+00:00",
       "notice": "",
       "notified": "99ee24934719ec0a32446e7272ae1b4241c4e4e35c4501c8e643dc752e771018"
+    },
+    "719212": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 8`376.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 08.12.2026",
+        "buyer": "სსიპ „ინფორმაციული ტექნოლოგიების სააგენტო“",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 18.12.2026",
+        "id": "719212",
+        "link": "https://tenders.procurement.gov.ge/public/?go=719212",
+        "reg_num": "NAT260026593",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-11T06:20:37.508184+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-11T06:20:33.949877+00:00",
+  "updated_at": "2026-12-11T06:20:50.377178+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -10814,14 +10883,14 @@
     },
     "2026-12-10/gemini-3.5-flash-lite": {
       "date": "2026-12-10",
-      "input": 0,
+      "input": 25749,
       "model": "gemini-3.5-flash-lite",
-      "output": 0,
+      "output": 280,
       "quota_errors": 0,
-      "requests": 1,
-      "reserved_tokens": 11185,
-      "total": 0,
-      "unknown_usage": 1
+      "requests": 2,
+      "reserved_tokens": 26421,
+      "total": 26029,
+      "unknown_usage": 0
     }
   },
   "version": 1
