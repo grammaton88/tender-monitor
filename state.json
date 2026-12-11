@@ -3205,6 +3205,12 @@
       "subject": "უკაბელო დაშვების მოწყობილობა (WiFi) - 4 ცალი",
       "warranty": "არანაკლებ 5 წლის განმავლობაში"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/6c10f37740690210a3b4e6c9ec885e588d7f3002f1d465a750b1ca22e8edd039": {
+      "confidential": null,
+      "delivery_deadline": "ლიცენზიების გააქტიურება მოთხოვნიდან არაუმეტეს 72 საათში (არაუადრეს 2026 წლის 29 დეკემბრისა), მომსახურება 1 წლის განმავლობაში",
+      "subject": "Microsoft-ის საოფისე პროგრამული პაკეტების ლიცენზიები (Microsoft 365 Business Premium, Microsoft Defender Suite, Microsoft 365 Business Basic, Microsoft Intune Remote Help, Power BI)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/70e5e876b7c6d8ca4a37b475fea38df7571300402e88c6bd617e7c3c666df133": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 150 კალენდარული დღე",
@@ -3611,7 +3617,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796669244.6902502,
-  "last_request_at": 1796970081.3677745,
+  "last_request_at": 1796970100.0918913,
   "tenders": {
     "694702": {
       "details": {
@@ -9119,6 +9125,23 @@
       "notice": "",
       "notified": "fa309cfbe7ff3b9cf05865dc2d3c039e993fe67b09960c66a61052b11cb2c45a"
     },
+    "714763": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 193`650.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 09.12.2026",
+        "buyer": "სს \"საქართველოს სახელმწიფო ელექტროსისტემა",
+        "category": "48300000-დოკუმენტების, გრაფიკული გამოსახულებების შექმნის, გამოსახულების დამუშავების, დაგეგმვისა და წარმადობის გაზრდის პროგრამული პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 12.01.2027",
+        "id": "714763",
+        "link": "https://tenders.procurement.gov.ge/public/?go=714763",
+        "reg_num": "NAT260026792",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-11T06:21:36.867332+00:00",
+      "notice": ""
+    },
     "714838": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 27`442.00 ლარი",
@@ -10516,7 +10539,44 @@
         "reg_num": "NAT260026426",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2196851": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6c10f37740690210a3b4e6c9ec885e588d7f3002f1d465a750b1ca22e8edd039",
+          "error": "",
+          "hash": "f95253421be39e4f93be389be8dfb691ebaf9e1f8ceffee676ff875f8492a1e4",
+          "id": "que/2196851",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196851&code=1796406971"
+        },
+        "que/2196858": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6c10f37740690210a3b4e6c9ec885e588d7f3002f1d465a750b1ca22e8edd039",
+          "error": "",
+          "hash": "a2fb0c2b90f6a5e13fcdb7180b07423e1a575bbd6e19c0d39be8d8d281b1061c",
+          "id": "que/2196858",
+          "name": "ფასების ცხრილი (დანართი N1)- ლიცენზიები.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196858&code=1796407149"
+        },
+        "que/2196889": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6c10f37740690210a3b4e6c9ec885e588d7f3002f1d465a750b1ca22e8edd039",
+          "error": "",
+          "hash": "92008493a5fe39d3b72df741e3c90c646c55899103de4c38b7a11f0c557faa57",
+          "id": "que/2196889",
+          "name": "ოქმი 1 - Microsoft ლიცენზიები-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2196889&code=1796408166"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6c10f37740690210a3b4e6c9ec885e588d7f3002f1d465a750b1ca22e8edd039",
+          "error": "",
+          "hash": "22695dc07febe40fac93f2c80b5c543a330bc8ae03dc6433be2e104eed034765",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=718700"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-07T18:45:24.004769+00:00",
       "notice": "",
@@ -10821,7 +10881,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-11T06:21:23.158110+00:00",
+  "updated_at": "2026-12-11T06:21:40.091942+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11016,10 +11076,10 @@
       "model": "gemini-3.5-flash-lite",
       "output": 732,
       "quota_errors": 0,
-      "requests": 4,
-      "reserved_tokens": 44978,
+      "requests": 5,
+      "reserved_tokens": 56618,
       "total": 44602,
-      "unknown_usage": 0
+      "unknown_usage": 1
     }
   },
   "version": 1
