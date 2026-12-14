@@ -3199,6 +3199,12 @@
       "subject": "მონაცემთა გაჟონვის პრევენციის მიზნით (DLP) სისტემის პროგრამული პაკეტი, არანაკლებ 300 მოწყობილობის ლიცენზირება",
       "warranty": "არანაკლებ 12 თვეს"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/6a2e64816821a87e2f39434936f29afcecc8401c40c49f003a44c8df59b4d223": {
+      "confidential": null,
+      "delivery_deadline": "2027 წლის 01 იანვრიდან ან ხელშეკრულების გაფორმებიდან 30 კალენდარული დღე",
+      "subject": "ვოიპ ტელეფონები (100 ცალი, 15 ცალი, 50 ცალი)",
+      "warranty": "არანაკლებ 1 წლის განმავლობაში"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/6bb3eb87b264687287a53beb8338dbd9239a09919531f3e4cdadb543e26e6514": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 50 კალენდარული დღე",
@@ -3427,6 +3433,12 @@
       "subject": "სხვადასხვა სახის ქსელური საქონლის შესყიდვა (ქსელური კომუტატორი 12 პორტიანი - 20 ცალი, 24 პორტიანი - 50 ცალი, 48 პორტიანი - 50 ცალი, A ტიპის ქსელური მარშრუტიზატორი - 50 ცალი, B ტიპის ქსელური მარშრუტიზატორი - 10 ცალი)",
       "warranty": "მინიმუმ 1 წლიანი მწარმოებლის საგარანტიო მომსახურება"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან, მაგრამ არაუადრეს 2027 წლის 01 იანვრისა 2027 წლის 31 დეკემბრის ჩათვლით",
+      "subject": "Google Workspace-ის ლიცენზიებისა და ადმინისტრირების მომსახურება (150 ერთეული Google Workspace Business Starter და 5 ერთეული Google Workspace Business Standard)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/be442bd77c2816a098f78f7a105d81cb738597277dacddd2e695f95efb47dfb9": {
       "confidential": "საიდუმლო გრიფით",
       "delivery_deadline": null,
@@ -3623,7 +3635,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1796970114.7444425,
-  "last_request_at": 1797229654.2550247,
+  "last_request_at": 1797229678.9108634,
   "tenders": {
     "694702": {
       "details": {
@@ -10813,7 +10825,44 @@
         "reg_num": "NAT260027070",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2197984": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6a2e64816821a87e2f39434936f29afcecc8401c40c49f003a44c8df59b4d223",
+          "error": "",
+          "hash": "6aa8ee4ad3df41e6c60f253985fc2336917febc64ed4a1bdca5747c047374bc1",
+          "id": "que/2197984",
+          "name": "ფასების ცხრილი ( დანართი N1).xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2197984&code=1796655754"
+        },
+        "que/2202499": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6a2e64816821a87e2f39434936f29afcecc8401c40c49f003a44c8df59b4d223",
+          "error": "",
+          "hash": "1aef2f9ac6438d77a07dc405c07a2603ff007827bc5688b87662e6928d4cffd3",
+          "id": "que/2202499",
+          "name": "ოქმი N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2202499&code=1796992758"
+        },
+        "que/2202505": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6a2e64816821a87e2f39434936f29afcecc8401c40c49f003a44c8df59b4d223",
+          "error": "",
+          "hash": "29645c802e729dba4a95b229c81009eb6c859d83a6198ae5f0364d787f2f2eef",
+          "id": "que/2202505",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2202505&code=1796992967"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6a2e64816821a87e2f39434936f29afcecc8401c40c49f003a44c8df59b4d223",
+          "error": "",
+          "hash": "f3b069433eb2b19d25a10b4eaa5b285ea3b6a6c2cf1273de409f6a7ab38a9d0e",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=719048"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-14T06:27:31.392177+00:00",
       "notice": ""
@@ -10831,8 +10880,9 @@
         "status": "გამოცხადებულია"
       },
       "documents": {},
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "",
       "first_seen": "2026-12-11T06:21:08.963313+00:00",
+      "notice": "",
       "notified": "8eb5a750be1cac43982b81f4f582b560330d552dbd4bf4473bdf52daad213e7a"
     },
     "719212": {
@@ -10949,13 +10999,76 @@
           "url": "https://tenders.procurement.gov.ge/public/?go=719919"
         }
       },
-      "error": "",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
       "notice": "",
       "notified": "fa814da10e29356cca70977a60a49d3c572439b7c27da6adeec1aea694924ffe"
+    },
+    "720322": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 45`000.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 11.12.2026",
+        "buyer": "საქართველოს კულტურული მემკვიდრეობის დაცვის ეროვნული სააგენტო",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 21.12.2026",
+        "id": "720322",
+        "link": "https://tenders.procurement.gov.ge/public/?go=720322",
+        "reg_num": "NAT260027205",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2203042": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa",
+          "error": "",
+          "hash": "bdf999f90986be3b0bfc6316f3d2e740eca0f0879fb99815e752b1dab24f149e",
+          "id": "que/2203042",
+          "name": "Google_Workspace_TOR_2027.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203042&code=1797010004"
+        },
+        "que/2203044": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa",
+          "error": "",
+          "hash": "e573d13cae4af8c05e526ca3cf52f7b42e86c54d3b860b8bd68ae1bb4ee4e360",
+          "id": "que/2203044",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203044&code=1797010127"
+        },
+        "que/2203133": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa",
+          "error": "",
+          "hash": "1bcbb8ae418da49d5b470b52074fdae5dd8b1febb503698144433a2534bfc24b",
+          "id": "que/2203133",
+          "name": "ხელშეკრულების პროექტი (მეილების ლიცენზია).pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203133&code=1797012956"
+        },
+        "que/2203171": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa",
+          "error": "",
+          "hash": "93f020f9bc61b47bd85ea38caddcd3cd46d1a83a6f803b460945f35a3a08559f",
+          "id": "que/2203171",
+          "name": "ოქმი N1 ლიცენზიები 11.12.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203171&code=1797015672"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/bdb0bdfa776af831153bb45a71a63fdebc0e58e595bc7c66a1e7731100cc0cfa",
+          "error": "",
+          "hash": "3f4a9f8b134e3bf5efa97d47bd6bd767dd7653a64080b6936eff792ffbcfda0d",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=720322"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-14T06:27:40.406336+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-14T06:27:38.836369+00:00",
+  "updated_at": "2026-12-14T06:27:58.910952+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11157,14 +11270,14 @@
     },
     "2026-12-13/gemini-3.5-flash-lite": {
       "date": "2026-12-13",
-      "input": 7877,
+      "input": 16999,
       "model": "gemini-3.5-flash-lite",
-      "output": 106,
+      "output": 230,
       "quota_errors": 0,
-      "requests": 1,
-      "reserved_tokens": 8177,
-      "total": 7983,
-      "unknown_usage": 0
+      "requests": 3,
+      "reserved_tokens": 37779,
+      "total": 17229,
+      "unknown_usage": 1
     }
   },
   "version": 1
