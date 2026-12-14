@@ -3640,7 +3640,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1796970114.7444425,
+  "last_monitor_run_at": 1797229721.7369068,
   "last_request_at": 1797229678.9108634,
   "tenders": {
     "694702": {
@@ -10871,7 +10871,8 @@
       },
       "error": "",
       "first_seen": "2026-12-14T06:27:31.392177+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "d4600d612d254548e580b29acad49eb0303d459bc21fa60b402372f5f36866aa"
     },
     "719078": {
       "details": {
@@ -10933,7 +10934,7 @@
       "error": "",
       "first_seen": "2026-12-11T06:21:08.963313+00:00",
       "notice": "",
-      "notified": "8eb5a750be1cac43982b81f4f582b560330d552dbd4bf4473bdf52daad213e7a"
+      "notified": "5fcb440e0501bf6ba2910e6ffae9b58068e52dfd77977a82e875ff88710fa466"
     },
     "719212": {
       "details": {
@@ -11052,7 +11053,7 @@
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
       "notice": "",
-      "notified": "fa814da10e29356cca70977a60a49d3c572439b7c27da6adeec1aea694924ffe"
+      "notified": "feddfd117597f52ba933ff10fed67ef395f3ce7281ce00ada4c5b125240fbc08"
     },
     "720322": {
       "details": {
@@ -11115,10 +11116,11 @@
       },
       "error": "",
       "first_seen": "2026-12-14T06:27:40.406336+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "d4a98c1e99d976dc4128bb74f7906db2de1b739e84fc0f1a6a43bc94580d0304"
     }
   },
-  "updated_at": "2026-12-14T06:28:33.453891+00:00",
+  "updated_at": "2026-12-14T06:28:41.736975+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
