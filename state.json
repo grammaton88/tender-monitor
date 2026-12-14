@@ -3283,6 +3283,12 @@
       "subject": "50 ცალი რეგიონის უსაფრთხო VPN მარშრუტიზატორი და 1 კომპლექტი ცენტრალიზებული მართვის სისტემა",
       "warranty": "არანაკლებ 1 წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/8b0e4cb1a9362d11f6fb0868a4d4fc5f5786e37bde3ecfb7340d6dcbe13a0031": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 10 კალენდარული დღე, მაგრამ არაუგვიანეს 2026 წლის 28 დეკემბრისა",
+      "subject": "Microsoft 365 Business Standard (137), Microsoft 365 Business Premium (50), PDF ფაილების რედაქტირების ლიცენზიები (5), Microsoft Power BI Premium (7)",
+      "warranty": "არანაკლებ 1 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/8d1f2df35bfeef2746c38659e082df350364d7c186b6735f165f9b839723faf2": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 10 სამუშაო დღე",
@@ -10879,7 +10885,51 @@
         "reg_num": "NAT260026625",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2198446": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/8b0e4cb1a9362d11f6fb0868a4d4fc5f5786e37bde3ecfb7340d6dcbe13a0031",
+          "error": "",
+          "hash": "bb754abd221b69988cfee12b7be4121f8de8eb50b2f28e0279d4cced55b008dd",
+          "id": "que/2198446",
+          "name": "Offiice ტექნიკური მოთხოვნები.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2198446&code=1796665384"
+        },
+        "que/2199298": {
+          "error": "Unsupported file or HTML/session error instead of PDF/DOCX/XLSX",
+          "id": "que/2199298",
+          "name": "ფასების ცხრილი  (დანართი N1)  (3).xls",
+          "status": "skipped",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2199298&code=1796743565"
+        },
+        "que/2199299": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/8b0e4cb1a9362d11f6fb0868a4d4fc5f5786e37bde3ecfb7340d6dcbe13a0031",
+          "error": "",
+          "hash": "37b25e40186ae39053f10256d4de78702c07e95fc335da0ecec16f0ac60f5f5d",
+          "id": "que/2199299",
+          "name": "ხელშკრულების პროექტი  - საოფისე პროგრამები.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2199299&code=1796743585"
+        },
+        "que/2199339": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/8b0e4cb1a9362d11f6fb0868a4d4fc5f5786e37bde3ecfb7340d6dcbe13a0031",
+          "error": "",
+          "hash": "24c32342b9efd16c9ad51f0fee1e2ce3af3b66647ecc6c95d6017313d4ff75c4",
+          "id": "que/2199339",
+          "name": "ოქმი N1 -საოფისე პროგრამების ლიცენზიების შესყიდვა.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2199339&code=1796744481"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/8b0e4cb1a9362d11f6fb0868a4d4fc5f5786e37bde3ecfb7340d6dcbe13a0031",
+          "error": "",
+          "hash": "57b64c340b33c2556ab207bc24a377d0a96d1da72cdcc8478f4980cb7d308697",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=719078"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-11T06:21:08.963313+00:00",
       "notice": "",
@@ -11068,7 +11118,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-14T06:27:58.910952+00:00",
+  "updated_at": "2026-12-14T06:28:17.296807+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11270,14 +11320,14 @@
     },
     "2026-12-13/gemini-3.5-flash-lite": {
       "date": "2026-12-13",
-      "input": 16999,
+      "input": 35963,
       "model": "gemini-3.5-flash-lite",
-      "output": 230,
+      "output": 363,
       "quota_errors": 0,
       "requests": 3,
       "reserved_tokens": 37779,
-      "total": 17229,
-      "unknown_usage": 1
+      "total": 36326,
+      "unknown_usage": 0
     }
   },
   "version": 1
