@@ -3265,6 +3265,12 @@
       "subject": "ქსელური მოწყობილობები: არამართვადი ქსელური კომუტატორი 8 პორტიანი (20 ცალი), არამართვადი ქსელური კომუტატორი 16 პორტიანი (10 ცალი), 6 პორტიანი PoE სვიჩი (10 ცალი), 8 პორტიანი PoE სვიჩი (10 ცალი), 24 პორტიანი PoE სვიჩი (5 ცალი), 48 პორტიანი PoE სვიჩი (2 ცალი), პაჩკორდი 0.3 მ (250 ცალი), პაჩკორდი 0.5 მ (250 ცალი), პაჩკორდი 1.5 მ (250 ცალი)",
       "warranty": "არანაკლებ 1 წელი მიღება-ჩაბარების აქტის გაფორმების დღიდან"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/7f47da6742e6fa23f365ae560d80592b67e6f7ad97064f71e2803cc21f99780b": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 10 სამუშაო დღის ვადაში",
+      "subject": "Red Hat Linux Server Premium (Physical or Virtual Nodes) 10-ის ლიცენზიისა და ტექნიკური მხარდაჭერის განახლება",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/7f9d720ba36ed2ff4c2e3e9f49e1113955baadfd1606420ff3b3aff0db7e5a43": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების ორმხრივად გაფორმებიდან არაუგვიანეს 2026 წლის 20 დეკემბრისა",
@@ -3641,7 +3647,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1797229721.7369068,
-  "last_request_at": 1797229678.9108634,
+  "last_request_at": 1797574544.7333324,
   "tenders": {
     "694702": {
       "details": {
@@ -11050,7 +11056,7 @@
           "url": "https://tenders.procurement.gov.ge/public/?go=719919"
         }
       },
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
       "notice": "",
       "notified": "feddfd117597f52ba933ff10fed67ef395f3ce7281ce00ada4c5b125240fbc08"
@@ -11114,13 +11120,84 @@
           "url": "https://tenders.procurement.gov.ge/public/?go=720322"
         }
       },
-      "error": "",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-14T06:27:40.406336+00:00",
       "notice": "",
       "notified": "d4a98c1e99d976dc4128bb74f7906db2de1b739e84fc0f1a6a43bc94580d0304"
+    },
+    "720447": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 58`410.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 17.12.2026",
+        "buyer": "ა(ა)იპ \"მუნიციპალური სერვისების განვითარების სააგენტო\"",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 25.12.2026",
+        "id": "720447",
+        "link": "https://tenders.procurement.gov.ge/public/?go=720447",
+        "reg_num": "NAT260027759",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2203450": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/7f47da6742e6fa23f365ae560d80592b67e6f7ad97064f71e2803cc21f99780b",
+          "error": "",
+          "hash": "ba23f7807098fcdb355be7d3b5859ac1b5ac4ed31c7ac35a81327086d8579616",
+          "id": "que/2203450",
+          "name": "დანართი N1.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203450&code=1797245382"
+        },
+        "que/2203565": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/7f47da6742e6fa23f365ae560d80592b67e6f7ad97064f71e2803cc21f99780b",
+          "error": "",
+          "hash": "1870de4d682a0ae511ef9db1c56100afdb40afa58de5e1a7fef3593ea2d2571d",
+          "id": "que/2203565",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2203565&code=1797250077"
+        },
+        "que/2205502": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/7f47da6742e6fa23f365ae560d80592b67e6f7ad97064f71e2803cc21f99780b",
+          "error": "",
+          "hash": "6c53dfdd24c7918ea84716f0beaa2f4d50bd5ce0e676d0fb213b4c500fd7351b",
+          "id": "que/2205502",
+          "name": "ოქმი N1+-signed-signed-signed-signed-signed-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2205502&code=1797353986"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/7f47da6742e6fa23f365ae560d80592b67e6f7ad97064f71e2803cc21f99780b",
+          "error": "",
+          "hash": "82e59a1e7e8f63377f687d7cd8ce1596daf55dc6f7529ab7ceb5f489c6302c7f",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=720447"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-18T06:15:31.884014+00:00",
+      "notice": ""
+    },
+    "721162": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 95`720.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 16.12.2026",
+        "buyer": "შპს \"საქართველოს ფოსტა\"",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 24.12.2026",
+        "id": "721162",
+        "link": "https://tenders.procurement.gov.ge/public/?go=721162",
+        "reg_num": "GEO260000614",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-18T06:15:43.236281+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-18T06:15:30.399860+00:00",
+  "updated_at": "2026-12-18T06:15:46.771337+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11329,6 +11406,17 @@
       "requests": 3,
       "reserved_tokens": 37779,
       "total": 36326,
+      "unknown_usage": 0
+    },
+    "2026-12-17/gemini-3.5-flash-lite": {
+      "date": "2026-12-17",
+      "input": 14139,
+      "model": "gemini-3.5-flash-lite",
+      "output": 218,
+      "quota_errors": 0,
+      "requests": 2,
+      "reserved_tokens": 14911,
+      "total": 14357,
       "unknown_usage": 0
     }
   },
