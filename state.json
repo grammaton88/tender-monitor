@@ -3061,6 +3061,12 @@
       "subject": "არსებული ვირტუალიზაციის პლატფორმის ლიცენზიების განახლება ან ალტერნატიული ვირტუალიზაციის სისტემის მიწოდება, იმპლემენტაცია, მიგრაცია და ტექნიკური მხარდაჭერა",
       "warranty": "არანაკლებ 12 კალენდარული თვე"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/46ccbee46b1ed805a5a17800188772faedc7246932fad9dbac7788d95e362524": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 20 (ოცი) კალენდარული დღე",
+      "subject": "MSA 2060, StoreEasy 1660, FlexFabric 5945, 5510 24G 4SFP+ HI ტექნიკის გარანტია და ტექნიკური მხარდაჭერა",
+      "warranty": "3 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/4779b663a2774d7e07af41a24a86d34b1f2dfdb7ea19ccc3774e12bf304b818f": {
       "confidential": null,
       "delivery_deadline": "90 კალენდარული დღე ხელშეკრულების გაფორმებიდან",
@@ -3646,7 +3652,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1797229721.7369068,
+  "last_monitor_run_at": 1797574552.0198758,
   "last_request_at": 1797574544.7333324,
   "tenders": {
     "694702": {
@@ -11059,7 +11065,7 @@
       "error": "",
       "first_seen": "2026-12-11T06:21:01.445529+00:00",
       "notice": "",
-      "notified": "feddfd117597f52ba933ff10fed67ef395f3ce7281ce00ada4c5b125240fbc08"
+      "notified": "fa814da10e29356cca70977a60a49d3c572439b7c27da6adeec1aea694924ffe"
     },
     "720322": {
       "details": {
@@ -11123,7 +11129,7 @@
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-14T06:27:40.406336+00:00",
       "notice": "",
-      "notified": "d4a98c1e99d976dc4128bb74f7906db2de1b739e84fc0f1a6a43bc94580d0304"
+      "notified": "e196ac2d1af825daacc635889f6c6e920d759c1c9b22b48daf40aa17859605e4"
     },
     "720447": {
       "details": {
@@ -11177,7 +11183,8 @@
       },
       "error": "",
       "first_seen": "2026-12-18T06:15:31.884014+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "2d8353006300814603b474728d941fe4b19cce5ae910fa0e48a949a0b7088b55"
     },
     "721162": {
       "details": {
@@ -11191,13 +11198,33 @@
         "reg_num": "GEO260000614",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "app/7380018": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/46ccbee46b1ed805a5a17800188772faedc7246932fad9dbac7788d95e362524",
+          "error": "",
+          "hash": "a58de4d4f124f46872796673616ec24bd5c9f474238d5c0f4a54c6a529ac13e8",
+          "id": "app/7380018",
+          "name": "_შესყიდვის დოკუმენტაცია.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=app&file=7380018&code=1797425769"
+        },
+        "app/7380019": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/46ccbee46b1ed805a5a17800188772faedc7246932fad9dbac7788d95e362524",
+          "error": "",
+          "hash": "8f1468f5568f51595817c64cee21b7f192dc03cf17b87a913a85afa2f4f1fb1b",
+          "id": "app/7380019",
+          "name": "_ოქმი №1 GEO HPE-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=app&file=7380019&code=1797425779"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-18T06:15:43.236281+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "9d7022cfad942047ff813cc1f34e9a55d75b7903d1857f0cb2a354171aeccf0d"
     }
   },
-  "updated_at": "2026-12-18T06:15:46.771337+00:00",
+  "updated_at": "2026-12-18T06:15:52.019952+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
