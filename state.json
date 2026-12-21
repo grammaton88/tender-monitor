@@ -3517,6 +3517,12 @@
       "subject": "שեդგომი თაობის ქსელური ეკრანი, ბრანმაუერი (კლასტერი - 2 მოწყობილობა) - 2 ცალი",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47": {
+      "confidential": null,
+      "delivery_deadline": "2027 წლის 01 იანვრიდან 2027 წლის 31 დეკემბრის ჩათვლით",
+      "subject": "ინფორმაციული ტექნოლოგიების მიმართულებით მხარდაჭერის, ასევე კომპიუტერთან დაკავშირებული პროფესიონალური მომსახურების გაწევა, მხარდასაჭერი კომპიუტერული კომპლექტების რაოდენობა საშუალოდ 7 ერთეული",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/d6cabed05353054707852888b906d17831665c220bce122e5f9e9b6649380c71": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 45 კალენდარული დღე",
@@ -3652,7 +3658,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1797574552.0198758,
+  "last_monitor_run_at": 1797834123.5364742,
   "last_request_at": 1797834113.6633987,
   "tenders": {
     "694702": {
@@ -11126,10 +11132,10 @@
           "url": "https://tenders.procurement.gov.ge/public/?go=720322"
         }
       },
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "",
       "first_seen": "2026-12-14T06:27:40.406336+00:00",
       "notice": "",
-      "notified": "e196ac2d1af825daacc635889f6c6e920d759c1c9b22b48daf40aa17859605e4"
+      "notified": "d4a98c1e99d976dc4128bb74f7906db2de1b739e84fc0f1a6a43bc94580d0304"
     },
     "720447": {
       "details": {
@@ -11235,13 +11241,60 @@
         "reg_num": "NAT260027968",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2206800": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47",
+          "error": "",
+          "hash": "9df299b89934448551892294f08561072b97a6abdd61e54d65bff6ba4e3ac953",
+          "id": "que/2206800",
+          "name": "3_IT Service v2_ტექნიკური დავალება_2027.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2206800&code=1797459513"
+        },
+        "que/2206801": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47",
+          "error": "",
+          "hash": "76a35aea3005c3bf99c68cd166907a2345f6a7c78ed538e51f9024ee69b21bbe",
+          "id": "que/2206801",
+          "name": "1.3 ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2206801&code=1797459654"
+        },
+        "que/2206803": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47",
+          "error": "",
+          "hash": "3a2c96b602f41f1f5d58a1276646e9647d9d7e5d2505a5d76874f3156c7fc1ef",
+          "id": "que/2206803",
+          "name": "8_ხელშეკრულების_პროექტი_IT.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2206803&code=1797461906"
+        },
+        "que/2207694": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47",
+          "error": "",
+          "hash": "559b5fe54f9e7d567f359b109770bea897e9d0909d288a16f5fd87d7b0bd17be",
+          "id": "que/2207694",
+          "name": "1 სხდომის ოქმი 1 IT მომსახურებები-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2207694&code=1797535723"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/d5d443ef9fb3c47c1ea30ba9b2f94c7107e19cc1fc41e7d2577fc2ec4e606c47",
+          "error": "",
+          "hash": "167ca04120bb0ed64e068d675c67395c1c929b6aeaad1c1a0913f4c128049673",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=721327"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-21T06:21:49.065316+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "6053de33db4a28ce2b799814a07ec27f438c52c899f6e8d9cd6491c0dea083cc"
     }
   },
-  "updated_at": "2026-12-21T06:21:53.663453+00:00",
+  "updated_at": "2026-12-21T06:22:03.536550+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11465,14 +11518,14 @@
     },
     "2026-12-20/gemini-3.5-flash-lite": {
       "date": "2026-12-20",
-      "input": 0,
+      "input": 15464,
       "model": "gemini-3.5-flash-lite",
-      "output": 0,
+      "output": 133,
       "quota_errors": 0,
       "requests": 1,
       "reserved_tokens": 16344,
-      "total": 0,
-      "unknown_usage": 1
+      "total": 15597,
+      "unknown_usage": 0
     }
   },
   "version": 1
