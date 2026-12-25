@@ -3671,7 +3671,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1797834123.5364742,
-  "last_request_at": 1798179394.4724119,
+  "last_request_at": 1798179407.9383345,
   "tenders": {
     "694702": {
       "details": {
@@ -11204,6 +11204,23 @@
       "notice": "",
       "notified": "2d8353006300814603b474728d941fe4b19cce5ae910fa0e48a949a0b7088b55"
     },
+    "720929": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 16`779.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 23.12.2026",
+        "buyer": "სს \"საქართველოს სახელმწიფო ელექტროსისტემა",
+        "category": "48500000-საკომუნიკაციო და მულტიმედიის პროგრამული პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 11.01.2027",
+        "id": "720929",
+        "link": "https://tenders.procurement.gov.ge/public/?go=720929",
+        "reg_num": "SPA260001226",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-25T06:16:45.029197+00:00",
+      "notice": ""
+    },
     "721162": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 95`720.00 ლარი",
@@ -11439,7 +11456,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-25T06:16:40.296957+00:00",
+  "updated_at": "2026-12-25T06:17:02.553324+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11674,13 +11691,13 @@
     },
     "2026-12-24/gemini-3.5-flash-lite": {
       "date": "2026-12-24",
-      "input": 14968,
+      "input": 26420,
       "model": "gemini-3.5-flash-lite",
-      "output": 359,
+      "output": 485,
       "quota_errors": 0,
-      "requests": 2,
-      "reserved_tokens": 15540,
-      "total": 15327,
+      "requests": 3,
+      "reserved_tokens": 27272,
+      "total": 26905,
       "unknown_usage": 0
     }
   },
