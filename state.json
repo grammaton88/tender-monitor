@@ -3659,7 +3659,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1797834123.5364742,
-  "last_request_at": 1797834113.6633987,
+  "last_request_at": 1798179384.158534,
   "tenders": {
     "694702": {
       "details": {
@@ -11292,9 +11292,26 @@
       "first_seen": "2026-12-21T06:21:49.065316+00:00",
       "notice": "",
       "notified": "6053de33db4a28ce2b799814a07ec27f438c52c899f6e8d9cd6491c0dea083cc"
+    },
+    "722353": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 35`277.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 23.12.2026",
+        "buyer": "საქართველოს სახელმწიფო უსაფრთხოების სამსახური",
+        "category": "32500000-სატელეკომუნიკაციო მოწყობილობები და აქსესუარები",
+        "deadline": "წინადადებების მიღების ვადა: 12.01.2027",
+        "id": "722353",
+        "link": "https://tenders.procurement.gov.ge/public/?go=722353",
+        "reg_num": "NAT260028399",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2026-12-25T06:16:20.677230+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-21T06:22:03.536550+00:00",
+  "updated_at": "2026-12-25T06:16:24.158600+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11526,6 +11543,17 @@
       "reserved_tokens": 16344,
       "total": 15597,
       "unknown_usage": 0
+    },
+    "2026-12-24/gemini-3.5-flash-lite": {
+      "date": "2026-12-24",
+      "input": 0,
+      "model": "gemini-3.5-flash-lite",
+      "output": 0,
+      "quota_errors": 0,
+      "requests": 1,
+      "reserved_tokens": 8133,
+      "total": 0,
+      "unknown_usage": 1
     }
   },
   "version": 1
