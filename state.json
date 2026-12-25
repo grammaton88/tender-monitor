@@ -3391,6 +3391,12 @@
       "subject": "კავშირის წერტილების ოპტიკურ ბოჭკოვანი ქსელითა და რადიოსარელეო ხაზით მომსახურება (1200 წერტილი)",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუგვიანეს 35 კალენდარული დღე",
+      "subject": "არსებული ვიდეო/აუდიო საკონფერენციო სისტემის პროგრამული უზრუნველყოფის Cisco Webex Meetings A-FLEX-NUCM-MC ლიცენზიის განახლება, 10 ცალი",
+      "warranty": "აქტივაციიდან 1 წლის განმავლობაში"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/a4a6ffb0faca1109058fdf7fd3ef0458af232544f7fc351a27f0c5311d2840ed": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან 25 კალენდარული დღე",
@@ -3670,7 +3676,7 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1797834123.5364742,
+  "last_monitor_run_at": 1798179431.4993339,
   "last_request_at": 1798179407.9383345,
   "tenders": {
     "694702": {
@@ -11216,10 +11222,57 @@
         "reg_num": "SPA260001226",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2205283": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f",
+          "error": "",
+          "hash": "13bd29aeffc488ba63da48b0e5564c6989fd05ffef7a2a4073390d4a14f5dbfb",
+          "id": "que/2205283",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2205283&code=1797349278"
+        },
+        "que/2205406": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f",
+          "error": "",
+          "hash": "7da46b91ff2be3f666992a100ea2085fcc63c971bedbaf087bcd6bfa6cc0e89e",
+          "id": "que/2205406",
+          "name": "ტექნიკური დავალება.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2205406&code=1797352263"
+        },
+        "que/2209121": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f",
+          "error": "",
+          "hash": "3418ff267ea185243ee471035b4e0f469a1c7879381d0bc404f0745bc9293f86",
+          "id": "que/2209121",
+          "name": "ხელ-ბის პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2209121&code=1797852707"
+        },
+        "que/2211282": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f",
+          "error": "",
+          "hash": "dbb0a5865ed95f3db2c6b08c1c15e26dd790a78c2a3aa4b2c55665fe78740ad6",
+          "id": "que/2211282",
+          "name": "ოქმი №1  Cisco Webex Meetings A-FLEX-NUCM-MC) ლიცენზიის განახლების შესყიდვა.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2211282&code=1798036285"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/a3ee00439ea3d9121150a1444366b7bd0e2bbad73cb4893d696b0a845c7cd18f",
+          "error": "",
+          "hash": "2efbb7744d856436543db70e5fa058360ee24dcc89274417152792aaa72023a2",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=720929"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-25T06:16:45.029197+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "458f08b3a8498f692652594e1bb3c5b133873cb1a8d90e8b120c6579cb266eed"
     },
     "721162": {
       "details": {
@@ -11336,7 +11389,8 @@
       },
       "documents": {},
       "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "first_seen": "2026-12-25T06:16:27.900481+00:00"
+      "first_seen": "2026-12-25T06:16:27.900481+00:00",
+      "notified": "ad7f863285dc90090eb3143312240b03888b675dfe09aa4da70878a876e36675"
     },
     "721870": {
       "details": {
@@ -11399,7 +11453,8 @@
       },
       "error": "",
       "first_seen": "2026-12-25T06:16:28.003405+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "14d8b5729dca6872e5cb1d2e0a44a29480c9a52f9c597e1f9c977e32865dcfea"
     },
     "722353": {
       "details": {
@@ -11453,10 +11508,11 @@
       },
       "error": "",
       "first_seen": "2026-12-25T06:16:20.677230+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "a028df6ef51ccf8799944ac7ffb5f53b3b8357e43342d909a39e2a019f9960d2"
     }
   },
-  "updated_at": "2026-12-25T06:17:02.553324+00:00",
+  "updated_at": "2026-12-25T06:17:11.499419+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
