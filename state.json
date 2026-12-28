@@ -3157,6 +3157,12 @@
       "subject": "მონაცემების რეზერვირების უნივერსალური სისტემას (Barracuda) ერთწლიანი ქარხნული მხარდაჭერის სერვისების გაგრძელების შესყიდვა (მოდიფიკაცია - BBS490a-e; დასახელება Barracuda Backup Server Appliance 490 Energize; სერიული ნომერი - 2049555; რაოდენობა - 1 ცალი)",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/5c41b047e60a449f2633db896edc945084973e95520ebeec9d7c5095cb9abec7": {
+      "confidential": null,
+      "delivery_deadline": "არანაკლებ 36 თვეს გააქტიურებიდან (ხელშეკრულების გაფორმების შემდეგ არაუადრეს 2027 წლის 23 მაისა)",
+      "subject": "Odoo Enterprise პროგრამული უზრუნველყოფის - პროგრამული მომხმარებლების ლიცენზია (120 ცალი)",
+      "warranty": null
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/5c421f6e9b480cc031b127882362089f1bfaead59f85bfd6c29e78807510892c": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 10 სამუშაო დღის ვადაში",
@@ -3677,7 +3683,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1798179431.4993339,
-  "last_request_at": 1798179407.9383345,
+  "last_request_at": 1798438929.3868666,
   "tenders": {
     "694702": {
       "details": {
@@ -11388,8 +11394,9 @@
         "status": "გამოცხადებულია"
       },
       "documents": {},
-      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "error": "",
       "first_seen": "2026-12-25T06:16:27.900481+00:00",
+      "notice": "",
       "notified": "ad7f863285dc90090eb3143312240b03888b675dfe09aa4da70878a876e36675"
     },
     "721870": {
@@ -11510,9 +11517,63 @@
       "first_seen": "2026-12-25T06:16:20.677230+00:00",
       "notice": "",
       "notified": "a028df6ef51ccf8799944ac7ffb5f53b3b8357e43342d909a39e2a019f9960d2"
+    },
+    "722984": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 219`869.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 25.12.2026",
+        "buyer": "შპს საქართველოს გაზის ტრანსპორტირების კომპანია",
+        "category": "48200000-ქსელების, ინტერნეტისა და ინტრანეტის პროგრამული  პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 11.01.2027",
+        "id": "722984",
+        "link": "https://tenders.procurement.gov.ge/public/?go=722984",
+        "reg_num": "NAT260028600",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2213066": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/5c41b047e60a449f2633db896edc945084973e95520ebeec9d7c5095cb9abec7",
+          "error": "",
+          "hash": "367123ba475b71c28235ee0807587c54220a1bce7552b73f47fa5cd28b9f2a2f",
+          "id": "que/2213066",
+          "name": "ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2213066&code=1798199798"
+        },
+        "que/2213069": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/5c41b047e60a449f2633db896edc945084973e95520ebeec9d7c5095cb9abec7",
+          "error": "",
+          "hash": "79bfa5e07ba0b456525efc19f1862d49abc9c99f62776fa16e8417a81addf94b",
+          "id": "que/2213069",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2213069&code=1798199976"
+        },
+        "que/2213378": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/5c41b047e60a449f2633db896edc945084973e95520ebeec9d7c5095cb9abec7",
+          "error": "",
+          "hash": "dc615e1f4a9d4269bee5632b735c6ee01fca1d2f91cef06cc4f5ebdcb99be95f",
+          "id": "que/2213378",
+          "name": "ოქმი N1.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2213378&code=1798213389"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/5c41b047e60a449f2633db896edc945084973e95520ebeec9d7c5095cb9abec7",
+          "error": "",
+          "hash": "f4714d34aa26946f46a5f605df49a1da32474101da8d10b27b83d7cb573adced",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=722984"
+        }
+      },
+      "error": "",
+      "first_seen": "2026-12-28T06:21:50.158486+00:00",
+      "notice": ""
     }
   },
-  "updated_at": "2026-12-28T06:21:48.686650+00:00",
+  "updated_at": "2026-12-28T06:22:09.386916+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11755,6 +11816,17 @@
       "reserved_tokens": 27272,
       "total": 26905,
       "unknown_usage": 0
+    },
+    "2026-12-27/gemini-3.5-flash-lite": {
+      "date": "2026-12-27",
+      "input": 7586,
+      "model": "gemini-3.5-flash-lite",
+      "output": 106,
+      "quota_errors": 0,
+      "requests": 2,
+      "reserved_tokens": 16505,
+      "total": 7692,
+      "unknown_usage": 1
     }
   },
   "version": 1
