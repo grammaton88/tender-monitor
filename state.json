@@ -2953,6 +2953,12 @@
       "subject": "მედია მონიტორინგი (ტელევიზია, ბეჭდვითი მედია, საინფორმაციო სააგენტოები, სოციალური მედია) - 12 თვე",
       "warranty": null
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/1d243189a5ef8709f32aa94d2ae4af634c21827bd926465fcec00d97eb91ca19": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 10 კალენდარული დღის ვადაში",
+      "subject": "ციფრული უსაფრთხოების (SSL) სერტიფიკატები *.ms.gov.ge, *.apps.gov.ge დომეინებისთვის (რაოდენობა: 2)",
+      "warranty": "სერტიფიკატის გააქტიურებიდან 3 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/1d91a4bea52d9f73265a8f494fe8b7d63e92511ec4919eb4bed98f3bf00de0bc": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან, მაგრამ არაუადრეს 2027 წლის 06 იანვრიდან 1 წლის ვადით",
@@ -11393,7 +11399,44 @@
         "reg_num": "NAT260028362",
         "status": "გამოცხადებულია"
       },
-      "documents": {},
+      "documents": {
+        "que/2211370": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/1d243189a5ef8709f32aa94d2ae4af634c21827bd926465fcec00d97eb91ca19",
+          "error": "",
+          "hash": "7d06aa0e71090f2897f66b907200766de9284d1e306eaf5f4b9bb0a114bef4fd",
+          "id": "que/2211370",
+          "name": "დანართი N1.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2211370&code=1798040136"
+        },
+        "que/2211380": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/1d243189a5ef8709f32aa94d2ae4af634c21827bd926465fcec00d97eb91ca19",
+          "error": "",
+          "hash": "3be64645b39e668307a172ff3be5ee9bb36e7726927f01a996d60d8936cfc568",
+          "id": "que/2211380",
+          "name": "ოქმი N1 (ssl)-signed-signed-signed-signed-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2211380&code=1798040284"
+        },
+        "que/2211443": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/1d243189a5ef8709f32aa94d2ae4af634c21827bd926465fcec00d97eb91ca19",
+          "error": "",
+          "hash": "f94c320e8c2bad1d121043d959d21546636082f2cd42eae0dda5260e220fe62d",
+          "id": "que/2211443",
+          "name": "ხელშეკრულების პროექტი.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2211443&code=1798042872"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/1d243189a5ef8709f32aa94d2ae4af634c21827bd926465fcec00d97eb91ca19",
+          "error": "",
+          "hash": "32808d87efb3880b0d63b4aacc9640491ee87cc1b18c15e739a1d8ce7172b096",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=721659"
+        }
+      },
       "error": "",
       "first_seen": "2026-12-25T06:16:27.900481+00:00",
       "notice": "",
@@ -11573,7 +11616,7 @@
       "notice": ""
     }
   },
-  "updated_at": "2026-12-28T06:22:09.386916+00:00",
+  "updated_at": "2026-12-28T06:22:24.672159+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11819,14 +11862,14 @@
     },
     "2026-12-27/gemini-3.5-flash-lite": {
       "date": "2026-12-27",
-      "input": 7586,
+      "input": 15929,
       "model": "gemini-3.5-flash-lite",
-      "output": 106,
+      "output": 232,
       "quota_errors": 0,
       "requests": 2,
       "reserved_tokens": 16505,
-      "total": 7692,
-      "unknown_usage": 1
+      "total": 16161,
+      "unknown_usage": 0
     }
   },
   "version": 1
