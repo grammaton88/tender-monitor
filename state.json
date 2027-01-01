@@ -3025,6 +3025,12 @@
       "subject": "ქსელური მოწყობილობები (20 არამართვადი ქსელური კომუტატორი 8 პორტიანი, 10 არამართვადი ქსელური კომუტატორი 16 პორტიანი, 10 ცალი 6 პორტიანი PoE სვიჩი (4x PoE + 2x Uplink), 10 ცალი 8 პორტიანი PoE სვიჩი (8x PoE + 2x Uplink), 5 ცალი 24 პორტიანი PoE სვიჩი (Managed / Smart), 2 ცალი 48 პორტიანი PoE სვიჩი (Enterprise / Managed), 250 ცალი პაჩკორდი 0.3 მ, 250 ცალი პაჩკორდი 0.5 მ, 250 ცალი პაჩკორდი 1.5 მ)",
       "warranty": "არანაკლებ 1 წელი"
     },
+    "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან 11 კალენდარული თვე",
+      "subject": "დროის აღრიცხვის და ადამიანური რესურსების მართვის პროგრამული პაკეტი - 250 თანამშრომელზე",
+      "warranty": "3 წელი"
+    },
     "gemini-3.5-flash-lite/tender-keywords-v4/3247f8d2bcbf47d5738cf1ec25a4fe7dd0c673ffcfc0e4b3095d50235497da73": {
       "confidential": null,
       "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 180 კალენდარული დღის განმავლობაში",
@@ -3221,6 +3227,12 @@
       "confidential": "საიდუმლო გრიფით გაფორმდება ხელშეკრულება",
       "delivery_deadline": null,
       "subject": "ქსელური მოწყობილობები და აქსესუარები",
+      "warranty": null
+    },
+    "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac": {
+      "confidential": null,
+      "delivery_deadline": "ხელშეკრულების გაფორმებიდან არაუმეტეს 30 კალენდარული დღე",
+      "subject": "AutoCAD პროგრამული უზრუნველყოფის ლიცენზიები (პაკეტი 1: 1 ცალი; პაკეტი 2: 28 ცალი)",
       "warranty": null
     },
     "gemini-3.5-flash-lite/tender-keywords-v4/69ccc7c5a8107044a067b18dd4aa57e5b27252caded5f0aee930a16da3dcc1c5": {
@@ -3712,8 +3724,8 @@
     }
   },
   "initialized": true,
-  "last_monitor_run_at": 1798438950.943512,
-  "last_request_at": 1798784252.1719327,
+  "last_monitor_run_at": 1798784268.509553,
+  "last_request_at": 1798784263.966289,
   "tenders": {
     "694702": {
       "details": {
@@ -9235,7 +9247,7 @@
       },
       "documents": {
         "que/2179652": {
-          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
           "error": "",
           "hash": "3bd7781263385bc9879e280bc3e28c4e03a89a448aa196bb537bcdcaffb5467e",
           "id": "que/2179652",
@@ -9244,7 +9256,7 @@
           "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179652&code=1794910560"
         },
         "que/2179714": {
-          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
           "error": "",
           "hash": "dca52da185819d557be0d64092cb671300c976551b0c2a53d7d2b9c116e903ec",
           "id": "que/2179714",
@@ -9253,7 +9265,7 @@
           "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179714&code=1794913898"
         },
         "que/2179725": {
-          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
           "error": "",
           "hash": "7216a17af5a05e205b4099e94fe8bdae7d9e37f92119ce319a9ef7ed71b4d2f0",
           "id": "que/2179725",
@@ -9262,7 +9274,7 @@
           "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2179725&code=1794914179"
         },
         "que/2200730": {
-          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
           "error": "",
           "hash": "2b9f178cfd28121f680d3d6dce4962e1b60d467b9ad54d669517930e329fd28d",
           "id": "que/2200730",
@@ -9270,10 +9282,46 @@
           "status": "completed",
           "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2200730&code=1796833754"
         },
-        "tab-text": {
-          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/e2bfe798a851484002622b6fbffda0b2636188d21236ed022462a841e500e093",
+        "que/2216574": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
           "error": "",
-          "hash": "421add9206c9829d62b9da21bf7397c185c8406961eef012150b3bea7cd09679",
+          "hash": "9d058b9329149c84dbf30e8ab58128f20b6a289818483d881721447eb1382189",
+          "id": "que/2216574",
+          "name": "ოქმი  N2 ცვლილების განხორციელების შესახებ.pdf - 31.12.2026 11:52",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2216574&code=1798717978"
+        },
+        "que/2216575": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
+          "error": "",
+          "hash": "480b7e84665ae06e89febc10b973f77ec2652f17730cb9b766f7959f5bbdb772",
+          "id": "que/2216575",
+          "name": "კორექტირებული ფასების ცხრილი.xlsx - 31.12.2026 11:53",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2216575&code=1798718009"
+        },
+        "que/2216577": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
+          "error": "",
+          "hash": "480b7e84665ae06e89febc10b973f77ec2652f17730cb9b766f7959f5bbdb772",
+          "id": "que/2216577",
+          "name": "კორექტირებული ფასების ცხრილი.xlsx - 31.12.2026 11:54",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2216577&code=1798718064"
+        },
+        "que/2216578": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
+          "error": "",
+          "hash": "256fff50dc60ed4440c46c0613b4992ada25a166a34439537499edc97a88470f",
+          "id": "que/2216578",
+          "name": "კორექტირებული ფასების ცხრილი.xlsx - 31.12.2026 11:55",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2216578&code=1798718114"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/6701dbb9e62c90882d44db100d8c3bb06d9cd3b7f9774c319abf7f69cf6644ac",
+          "error": "",
+          "hash": "7696af70c18787623beb0093fd5887ee517f303a9c5d630703175ae7c33e086d",
           "id": "tab-text",
           "name": "Documentation tab (text)",
           "status": "completed",
@@ -9283,7 +9331,7 @@
       "error": "",
       "first_seen": "2026-12-11T06:21:36.867332+00:00",
       "notice": "",
-      "notified": "dc3fb94543e4f79195dddbab1a5bcb8d7d906ca46eacb09c8ef1dbcdd8f4b692"
+      "notified": "10ed20dc87aeb93ec3d57a4470f7a51b8715561454520595c0549cac4dfa00fd"
     },
     "714838": {
       "details": {
@@ -11305,10 +11353,10 @@
           "url": "https://tenders.procurement.gov.ge/public/?go=720929"
         }
       },
-      "error": "",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "first_seen": "2026-12-25T06:16:45.029197+00:00",
       "notice": "",
-      "notified": "458f08b3a8498f692652594e1bb3c5b133873cb1a8d90e8b120c6579cb266eed"
+      "notified": "cea78da3f59f53b7f1fb9d218c30ee1b7eba42d56eec52f702740b5cff3d568b"
     },
     "721162": {
       "details": {
@@ -11646,7 +11694,8 @@
       },
       "error": "",
       "first_seen": "2027-01-01T06:16:48.131275+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "b45928de4b9dc2a85e0b70e3a60ccd866f7f1f54b26fee85ada04146290aa1f9"
     },
     "722887": {
       "details": {
@@ -11682,7 +11731,72 @@
       },
       "error": "",
       "first_seen": "2027-01-01T06:17:21.967473+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "8436bcab117dae1be25102edc667663acf66f31548975eef65f7eeffe8de7351"
+    },
+    "722918": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 10`725.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 29.12.2026",
+        "buyer": "სოხუმის სახელმწიფო უნივერსიტეტი",
+        "category": "48400000-საქმიანი გარიგებებისა და პირადი საქმეების მართვის პროგრამული პაკეტები",
+        "deadline": "წინადადებების მიღების ვადა: 08.01.2027",
+        "id": "722918",
+        "link": "https://tenders.procurement.gov.ge/public/?go=722918",
+        "reg_num": "NAT260028795",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {
+        "que/2213748": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1",
+          "error": "",
+          "hash": "7056ea83fc3375f377a497351c7725398a229298c8dc4f2853b54c01cdc47f14",
+          "id": "que/2213748",
+          "name": "2Nდანართი  - ფასების ცხრილი.xlsx",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2213748&code=1798304090"
+        },
+        "que/2213749": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1",
+          "error": "",
+          "hash": "eaafc3a777f9697f2881f43c9cf956c63ac8508e87de69eb2f66996fe8b4f802",
+          "id": "que/2213749",
+          "name": "1 დანართი ტექ.დავალება აღრიცხვა.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2213749&code=1798304479"
+        },
+        "que/2214438": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1",
+          "error": "",
+          "hash": "ec2bedd492e8407f74b7eb15e4e48fa102858c015f9ab70e310ba6e3de1666df",
+          "id": "que/2214438",
+          "name": "1ოქმი სელფი (2)-signed.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2214438&code=1798479539"
+        },
+        "que/2214440": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1",
+          "error": "",
+          "hash": "14ee6de437387fe5e5eb467a67012195db6d5a60488fd3c481339e256121307c",
+          "id": "que/2214440",
+          "name": "28.12. ხელშეკრულების პროექტი  - HR.pdf",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/library/files.php?mode=que&file=2214440&code=1798479670"
+        },
+        "tab-text": {
+          "analysis_key": "gemini-3.5-flash-lite/tender-keywords-v4/323f97d0654386aee47df72af70928c6aba833c192a93eca11e2f91ab39e5de1",
+          "error": "",
+          "hash": "4954f272aae1e66a5386984dbab4200f79b8ee4c5bd2200c1e35c65a686736d8",
+          "id": "tab-text",
+          "name": "Documentation tab (text)",
+          "status": "completed",
+          "url": "https://tenders.procurement.gov.ge/public/?go=722918"
+        }
+      },
+      "error": "",
+      "first_seen": "2027-01-01T06:17:36.781940+00:00",
+      "notice": "",
+      "notified": "0616c286ce9ca756de05f68238eeef18bdbf00c0944aa57abf8e47284f680be3"
     },
     "722984": {
       "details": {
@@ -11800,7 +11914,8 @@
       },
       "error": "",
       "first_seen": "2027-01-01T06:17:07.742837+00:00",
-      "notice": ""
+      "notice": "",
+      "notified": "9dfb58ac927ca95683fe83286db3fe05f654557ee01d011bad95af8f157d322b"
     },
     "723999": {
       "details": {
@@ -11854,10 +11969,11 @@
       },
       "error": "",
       "first_seen": "2027-01-01T06:17:00.329953+00:00",
-      "notice": "Portal mentions confidential material. Public files may be incomplete; displayed values may be conditional. Verify on the portal."
+      "notice": "Portal mentions confidential material. Public files may be incomplete; displayed values may be conditional. Verify on the portal.",
+      "notified": "b715e0f3bb1a3af1b8362ec6f33ff493050cafc57bd80a0730ac9c97c0141ee2"
     }
   },
-  "updated_at": "2027-01-01T06:17:32.172009+00:00",
+  "updated_at": "2027-01-01T06:17:48.509622+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -12114,14 +12230,14 @@
     },
     "2026-12-31/gemini-3.5-flash-lite": {
       "date": "2026-12-31",
-      "input": 43891,
+      "input": 71071,
       "model": "gemini-3.5-flash-lite",
-      "output": 598,
+      "output": 791,
       "quota_errors": 0,
-      "requests": 5,
-      "reserved_tokens": 60945,
-      "total": 44489,
-      "unknown_usage": 1
+      "requests": 6,
+      "reserved_tokens": 74223,
+      "total": 71862,
+      "unknown_usage": 0
     }
   },
   "version": 1
