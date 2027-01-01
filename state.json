@@ -3689,7 +3689,7 @@
   },
   "initialized": true,
   "last_monitor_run_at": 1798438950.943512,
-  "last_request_at": 1798438929.3868666,
+  "last_request_at": 1798784214.9749875,
   "tenders": {
     "694702": {
       "details": {
@@ -11561,6 +11561,23 @@
       "notice": "",
       "notified": "a028df6ef51ccf8799944ac7ffb5f53b3b8357e43342d909a39e2a019f9960d2"
     },
+    "722782": {
+      "details": {
+        "amount": "შესყიდვის სავარაუდო ღირებულება: 28`075.00 ლარი",
+        "announce_date": "შესყიდვის გამოცხადების თარიღი: 29.12.2026",
+        "buyer": "შსს საპატრულო პოლიციის დეპარტამენტი",
+        "category": "32400000-ქსელები",
+        "deadline": "წინადადებების მიღების ვადა: 13.01.2027",
+        "id": "722782",
+        "link": "https://tenders.procurement.gov.ge/public/?go=722782",
+        "reg_num": "NAT260028800",
+        "status": "გამოცხადებულია"
+      },
+      "documents": {},
+      "error": "",
+      "first_seen": "2027-01-01T06:16:48.131275+00:00",
+      "notice": ""
+    },
     "722984": {
       "details": {
         "amount": "შესყიდვის სავარაუდო ღირებულება: 219`869.00 ლარი",
@@ -11617,7 +11634,7 @@
       "notified": "c0a9bbf671bbf6f351fe9d2a5692cc7df421a992c20327865b4527e1b6303db1"
     }
   },
-  "updated_at": "2026-12-28T06:22:30.943587+00:00",
+  "updated_at": "2027-01-01T06:16:54.975064+00:00",
   "usage": {
     "2026-10-22/gemini-3.5-flash-lite": {
       "date": "2026-10-22",
@@ -11871,6 +11888,17 @@
       "reserved_tokens": 16505,
       "total": 16161,
       "unknown_usage": 0
+    },
+    "2026-12-31/gemini-3.5-flash-lite": {
+      "date": "2026-12-31",
+      "input": 0,
+      "model": "gemini-3.5-flash-lite",
+      "output": 0,
+      "quota_errors": 0,
+      "requests": 1,
+      "reserved_tokens": 24455,
+      "total": 0,
+      "unknown_usage": 1
     }
   },
   "version": 1
